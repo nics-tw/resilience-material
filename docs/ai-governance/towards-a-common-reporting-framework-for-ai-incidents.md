@@ -1,3 +1,7 @@
+---
+description: "OECD AI 事件通用通報框架（OECD AI Papers No. 34）中文譯本，整理 29 個通報項目，協助各國與組織以一致、可互通的方式通報及監測 AI 事件。"
+---
+
 # OECD AI 事件通用通報框架
 
 > 本文翻譯自：OECD 發布 Towards a common reporting framework for AI incidents（OECD Artificial Intelligence Papers No. 34，2025 年）  

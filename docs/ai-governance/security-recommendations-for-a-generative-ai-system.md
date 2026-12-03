@@ -1,3 +1,7 @@
+---
+description: "法國 ANSSI 生成式 AI 系統安全建議（ANSSI-PA-102）中文譯本，說明生成式 AI 的攻擊情境，並針對訓練、部署與營運階段提出資安防護措施。"
+---
+
 # 法國 ANSSI 生成式 AI 系統安全建議
 
 > 本文翻譯自：法國國家資訊系統安全局（ANSSI）發布 Security recommendations for a generative AI system（ANSSI-PA-102，Version 1.0，2024 年 4 月 29 日）  

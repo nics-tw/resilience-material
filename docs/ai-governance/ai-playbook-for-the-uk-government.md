@@ -1,4 +1,5 @@
 ---
+description: "英國政府 AI 實務指南（AI Playbook for the UK Government）中文譯本，提出公部門使用 AI 的 10 項原則，涵蓋組建團隊、採購、倫理、法律與資安等實務指引。"
 toc_max_heading_level: 4
 ---
 
