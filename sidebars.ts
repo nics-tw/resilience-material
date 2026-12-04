@@ -154,6 +154,17 @@ const sidebars: SidebarsConfig = {
     },
     {
       type: 'category',
+      label: 'AI 治理',
+      collapsed: true,
+      link: { type: 'generated-index' },
+      items: [
+        'ai-governance/ai-playbook-for-the-uk-government',
+        'ai-governance/security-recommendations-for-a-generative-ai-system',
+        'ai-governance/towards-a-common-reporting-framework-for-ai-incidents',
+      ],
+    },
+    {
+      type: 'category',
       label: '附錄',
       collapsed: true,
       link: { type: 'generated-index' },

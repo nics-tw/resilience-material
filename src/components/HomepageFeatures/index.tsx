@@ -41,11 +41,21 @@ const FeatureList: FeatureItem[] = [
     ),
     link: '/material/category/高可用性',
   },
+  {
+    title: 'AI 治理',
+    Svg: require('@site/static/img/undraw_generating_response.svg').default,
+    description: (
+      <>
+        建立 AI 使用的治理機制，從模型盤點、品質監測到人為監督，確保 AI 應用安全、可靠且值得信賴。
+      </>
+    ),
+    link: '/material/category/ai-治理',
+  },
 ];
 
 function Feature({ title, Svg, description, link }: FeatureItem) {
   return (
-    <div className={clsx('col col--4')}>
+    <div className={clsx('col col--3')}>
       {/* 讓整個圖片可點擊 */}
       <div className="text--center">
         <Link to={link}>
@@ -53,11 +63,11 @@ function Feature({ title, Svg, description, link }: FeatureItem) {
         </Link>
       </div>
       
-      <div className="text--center padding-horiz--md">
+      <div className="text--center padding-horiz--sm">
         <Heading as="h2">
           <Link to={link}>{title}</Link>
         </Heading>
-        <p>{description}</p>
+        <p className={styles.featureDescription}>{description}</p>
       </div>
     </div>
   );
