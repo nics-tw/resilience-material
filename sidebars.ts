@@ -156,7 +156,7 @@ const sidebars: SidebarsConfig = {
       type: 'category',
       label: 'AI 治理',
       collapsed: true,
-      link: { type: 'generated-index' },
+      link: { type: 'generated-index', slug: '/ai-governance/' },
       items: [
         'ai-governance/ai-playbook-for-the-uk-government',
         'ai-governance/security-recommendations-for-a-generative-ai-system',

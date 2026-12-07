@@ -49,7 +49,7 @@ const FeatureList: FeatureItem[] = [
         建立 AI 使用的治理機制，從模型盤點、品質監測到人為監督，確保 AI 應用安全、可靠且值得信賴。
       </>
     ),
-    link: '/material/category/ai-治理',
+    link: '/material/ai-governance/',
   },
 ];
 
