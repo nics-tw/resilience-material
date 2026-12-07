@@ -11,7 +11,7 @@ description: "法國 ANSSI 生成式 AI 系統安全建議（ANSSI-PA-102）中�
 > 授權：原文為法國國家資訊系統安全局（ANSSI）之原創作品，以法國 Etalab「開放授權 2.0 版」（Open Licence v2.0）釋出；本譯文依該授權條款翻譯及改作，非 ANSSI 官方譯本。  
 > 更動：未收錄原文之封面、版本更動紀錄及目次；建議清單（Recommendation List）之頁碼改以網頁連結呈現。
 >
-> 本譯文係譯自 ANSSI 發布之英文版（該英文版為法文原版《Recommandations de sécurité pour un système d'IA générative》）。各版本或譯文與原文如有歧異，一概以法文原版為唯一準據。
+> 本譯文係譯自 ANSSI 發布之英文版（該英文版為法文原版《Recommandations de sécurité pour un système d'IA générative》之譯本）。各版本或譯文與原文如有歧異，一概以法文原版為唯一準據。
 
 ## 文件資訊
 
