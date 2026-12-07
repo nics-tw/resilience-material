@@ -140,7 +140,7 @@ ANSSI 亦曾於 2023 年 11 月與 NCSC-UK 聯署了一份關於 AI 安全的文
 
 [圖 1](#fig-1) 描述了生成式 AI 系統生命週期的範例。
 
-<span id="fig-1" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="fig-1" />
 
 ![圖 1：生成式 AI 系統生命週期範例](img/anssi-fig1.jpg)
 
@@ -156,7 +156,7 @@ ANSSI 亦曾於 2023 年 11 月與 NCSC-UK 聯署了一份關於 AI 安全的文
 
 [圖 2](#fig-2) 展示了生成式 AI 系統各設計階段的責任分擔範例。
 
-<span id="fig-2" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="fig-2" />
 
 ![圖 2：生成式 AI 系統的責任分擔情境](img/anssi-fig2.jpg)
 
@@ -166,7 +166,7 @@ ANSSI 亦曾於 2023 年 11 月與 NCSC-UK 聯署了一份關於 AI 安全的文
 
 [圖 3](#fig-3) 說明將生成式 AI 系統整合至資訊系統的方式，以及內部與外部互動的重要注意事項。
 
-<span id="fig-3" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="fig-3" />
 
 ![圖 3：將生成式 AI 系統整合至既有資訊系統](img/anssi-fig3.jpg)
 
@@ -174,7 +174,7 @@ ANSSI 亦曾於 2023 年 11 月與 NCSC-UK 聯署了一份關於 AI 安全的文
 
 必須特別留意這些互動關係，並將其納入專案所有階段的分析範圍。
 
-<span id="r1" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r1" />
 
 :::note[R1　將安全納入 AI 系統生命週期的所有階段]
 
@@ -187,7 +187,7 @@ ANSSI 亦曾於 2023 年 11 月與 NCSC-UK 聯署了一份關於 AI 安全的文
 
 [圖 4](#fig-4) 描述了生成式 AI 系統一般架構的範例。
 
-<span id="fig-4" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="fig-4" />
 
 ![圖 4：生成式 AI 系統一般架構](img/anssi-fig4.jpg)
 
@@ -229,7 +229,7 @@ ANSSI 亦曾於 2023 年 11 月與 NCSC-UK 聯署了一份關於 AI 安全的文
 
 [圖 5](#fig-5) 描述了資訊系統中生成式 AI 系統遭受攻擊的一些範例。
 
-<span id="fig-5" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="fig-5" />
 
 ![圖 5：資訊系統中生成式 AI 系統的攻擊情境](img/anssi-fig5.jpg)
 
@@ -265,7 +265,7 @@ ANSSI 亦曾於 2023 年 11 月與 NCSC-UK 聯署了一份關於 AI 安全的文
 
 因此，風險分析（例如採用 EBIOS-RM [[23](#ref-23)] 方法）應儘早展開，亦即在訓練階段之前就開始。
 
-<span id="r2" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r2" />
 
 :::note[R2　在訓練階段之前對 AI 系統進行風險分析]
 
@@ -287,7 +287,7 @@ AI 系統的風險分析必須處理以下議題：
 
 在專案設計階段，必須將外部函式庫與模組的使用納入考量，以識別與這些模組相關的潛在弱點。其目的是針對鎖定 AI 系統正常運作所需元件的供應鏈攻擊，提供最高程度的防護。請參閱 ANSSI《Controlling the digital risk - The trust advantage》[[22](#ref-22)]或 CISA 的相關文件[[8](#ref-8)]。
 
-<span id="r3" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r3" />
 
 :::note[R3　評估 AI 系統所使用之函式庫與外部模組的信任等級]
 
@@ -297,7 +297,7 @@ AI 系統的風險分析必須處理以下議題：
 
 評估非由組織自行管理的資料來源，與評估軟體元件（函式庫與外部模組）一樣至關重要。這些來源可能包括從網際網路取得的訓練資料集、模型效能驗證集，或在營運階段使用的額外資料集。
 
-<span id="r4" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r4" />
 
 :::note[R4　評估 AI 系統所使用之外部資料來源的信任等級]
 
@@ -309,7 +309,7 @@ AI 系統的風險分析必須處理以下議題：
 
 一般而言，建議在 AI 系統的設計與實作過程中採用良好的開發實務。這些良好實務有時統稱為 DevSecOps 或以「安全設計」（security-by-design）一詞概括。如需進一步資訊，請參閱 ANSSI 針對此主題發布的指引[[28](#ref-28)]、NIST 的相關文件[[10](#ref-10)]，或遵循 NCSC-UK[[5](#ref-5)] 與 CISA[[11](#ref-11)] 的建議。
 
-<span id="r5" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r5" />
 
 :::note[R5　將 DevSecOps 原則應用於專案的所有階段]
 
@@ -325,7 +325,7 @@ AI 系統的風險分析必須處理以下議題：
 
 為了實作 AI 模型，需要將該模型的各項參數（權重、偏差等）儲存於檔案中。有數種檔案格式可用於此目的，其中部分格式可能帶來任意程式碼執行的風險，例如實作了載入序列化物件功能的格式。因此，宜優先採用能將模型的資料參數與模型的可執行程式碼資料嚴格分離的格式。
 
-<span id="r6" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r6" />
 
 :::note[R6　使用安全的 AI 模型格式]
 
@@ -348,7 +348,7 @@ AI 系統的風險分析必須處理以下議題：
 
 同樣地，若希望將專有 AI 模型保持機密，當該模型儲存於不可信賴的環境中（例如雲端服務供應商，或嵌入於 IoT 等實體託管設備中），則必須針對其採取特定的安全措施。
 
-<span id="r7" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r7" />
 
 :::note[R7　從 AI 系統設計階段起管理資料機密性議題]
 
@@ -370,7 +370,7 @@ AI 系統的風險分析必須處理以下議題：
 
 因此，每次重新訓練模型時，都必須重新考量資訊存取權限議題，包括模型在正式環境中使用所衍生的資料（額外的業務資料、使用者查詢等）。
 
-<span id="r8" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r8" />
 
 :::note[R8　從 AI 系統設計階段起管理使用者對資料的存取權限議題]
 
@@ -389,7 +389,7 @@ AI 系統的風險分析必須處理以下議題：
 
 舉例而言，不應使用 AI 系統來自動化執行組織技術基礎設施上的關鍵管理操作（例如網路組態或防火牆規則的探查與自動部署）。
 
-<span id="r9" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r9" />
 
 :::note[R9　禁止 AI 系統在資訊系統上自動執行關鍵操作]
 
@@ -401,7 +401,7 @@ AI 系統必須設定為無法在資訊系統上自動執行關鍵操作。
 
 AI 系統開發人員與系統管理員的角色及存取權限，必須在專案期間嚴格定義並確實執行。ANSSI 於相關主題指引[[21](#ref-21)]中所述之安全系統管理原則，必須在 AI 系統生命週期的所有階段加以落實。
 
-<span id="r10" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r10" />
 
 :::note[R10　管理並保護開發人員與系統管理員對 AI 系統的特殊權限存取]
 
@@ -424,7 +424,7 @@ AI 模型被視為與設計及訓練該模型所使用的資料具有相同的�
 
 :::
 
-<span id="r11" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r11" />
 
 :::note[R11　將 AI 系統託管於符合安全需求的可信賴環境中]
 
@@ -434,7 +434,7 @@ AI 系統於生命週期三個階段中的託管方式，必須與專案的安�
 
 AI 系統的訓練環境、部署環境與正式環境必須彼此隔離。此措施可降低環境之間橫向移動的風險。由於有權存取各環境的人員群組通常不同，這點尤為重要。
 
-<span id="r12" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r12" />
 
 :::note[R12　將 AI 系統的各階段隔離至專用環境]
 
@@ -449,7 +449,7 @@ AI 系統生命週期各階段所對應的三個技術環境應彼此隔離。�
 
 對於託管於網際網路上的 AI 系統，建議遵循 ANSSI 針對安全網際網路閘道設計所提出的建議[[25](#ref-25)]。
 
-<span id="r13" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r13" />
 
 :::note[R13　為託管於網際網路上的 AI 系統實作安全的網際網路閘道]
 
@@ -466,7 +466,7 @@ AI 系統生命週期各階段所對應的三個技術環境應彼此隔離。�
 
 <p style={{fontSize: '0.9em', color: 'var(--ifm-color-emphasis-700)'}}>註 15：公有雲端服務是一種由多個客戶共用、位於網際網路上的託管服務。</p>
 
-<span id="r14" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r14" />
 
 :::note[R14　在公有雲端服務部署 AI 系統時，優先選擇 SecNumCloud 託管服務]
 
@@ -482,7 +482,7 @@ AI 系統生命週期各階段所對應的三個技術環境應彼此隔離。�
 
 譯註 1. SecNumCloud 為法國 ANSSI 針對雲端服務供應商所訂定的資安資格認定制度。
 
-<span id="r15" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r15" />
 
 :::note[R15　提供不依賴 AI 系統的業務服務降級版本]
 
@@ -496,7 +496,7 @@ AI 系統生命週期各階段所對應的三個技術環境應彼此隔離。�
 
 這些 GPU 可能處理與 AI 模型運作相關的機敏資料。為防範資料外洩，這些 GPU 硬體元件應專供 AI 系統使用，不應與其他資訊系統業務應用程式共用。另一方面，GPU 可由多個 AI 模型共用，但前提是這些模型具有相同的機敏等級與相同的安全要求。
 
-<span id="r16" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r16" />
 
 :::note[R16　將 GPU 元件專供 AI 系統使用]
 
@@ -508,7 +508,7 @@ AI 系統生命週期各階段所對應的三個技術環境應彼此隔離。�
 
 與大多數業務應用程式一樣，AI 系統可能遭受旁通道攻擊。這類攻擊通常旨在竊取機敏資訊或破壞 AI 系統的正常運作。雖然大多數此類攻擊並非專門針對 AI 系統，但部分攻擊仍可能利用生成式 AI 系統特有的機制。
 
-<span id="r17" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r17" />
 
 :::note[R17　因應 AI 系統的旁通道攻擊]
 
@@ -526,7 +526,7 @@ AI 系統生命週期各階段所對應的三個技術環境應彼此隔離。�
 
 <p style={{fontSize: '0.9em', color: 'var(--ifm-color-emphasis-700)'}}>註 19：請參閱 CNIL 針對此主題的研究成果：[https://linc.cnil.fr/donnees-synthetiques-et-lhomme-crea-les-donnees-son-image-22](https://linc.cnil.fr/donnees-synthetiques-et-lhomme-crea-les-donnees-son-image-22)</p>
 
-<span id="r18" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r18" />
 
 :::note[R18　僅使用使用者可合法存取的資料來訓練 AI 模型]
 
@@ -536,7 +536,7 @@ AI 系統生命週期各階段所對應的三個技術環境應彼此隔離。�
 
 如前所述，專門針對模型訓練階段的攻擊是可行的，例如將惡意資料注入訓練資料集，或竄改特定資料，使模型部署至正式環境後發生異常。
 
-<span id="r19" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r19" />
 
 :::note[R19　保護 AI 模型訓練資料的完整性]
 
@@ -544,7 +544,7 @@ AI 系統生命週期各階段所對應的三個技術環境應彼此隔離。�
 
 :::
 
-<span id="r20" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r20" />
 
 :::note[R20　保護 AI 系統檔案的完整性]
 
@@ -558,7 +558,7 @@ AI 系統生命週期各階段所對應的三個技術環境應彼此隔離。�
 
 AI 模型可依固定週期重新訓練（例如每月一次）；也可在效能落差超過特定門檻值，或用於訓練模型的資料不再適用時觸發重新訓練；亦可視需求隨時執行。
 
-<span id="r21" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r21" />
 
 :::note[R21　不得在正式環境中重新訓練 AI 模型]
 
@@ -572,7 +572,7 @@ AI 模型可依固定週期重新訓練（例如每月一次）；也可在效�
 
 這些 CI/CD 鏈必須透過管理專用系統及專用且穩健的系統管理員工作站來操作。
 
-<span id="r22" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r22" />
 
 :::note[R22　保護 AI 系統的正式環境部署鏈]
 
@@ -582,7 +582,7 @@ AI 模型可依固定週期重新訓練（例如每月一次）；也可在效�
 
 應由受過 AI 系統特性相關訓練的專門團隊執行安全稽核。此階段必須在部署至正式環境之前進行，以測試 AI 系統固有的弱點（對抗式攻擊等）。
 
-<span id="r23" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r23" />
 
 :::note[R23　在部署至正式環境之前，對 AI 系統進行安全稽核]
 
@@ -599,7 +599,7 @@ AI 模型可依固定週期重新訓練（例如每月一次）；也可在效�
 
 若要對生成式 AI 系統進行安全稽核，可委託經 ANSSI 資格認定的 PASSI [[31](#ref-31)] 服務供應商執行。
 
-<span id="r24" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r24" />
 
 :::note[R24　在部署至正式環境之前，對 AI 系統進行業務測試]
 
@@ -625,7 +625,7 @@ AI 系統的功能測試可依指定頻率持續進行，而不限於部署階�
 
 最後，視使用情境而定，或許適合為 AI 模型回應的長度訂定上限。此舉可降低資料外洩的風險。
 
-<span id="r25" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r25" />
 
 :::note[R25　透過過濾使用者輸入與輸出來保護 AI 系統]
 
@@ -651,7 +651,7 @@ AI 系統與其他業務應用程式或其他資訊系統技術資源之間的�
 
 由此可見，能夠控管 AI 系統與其他資訊系統資源之間的互動至關重要。
 
-<span id="r26" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r26" />
 
 :::note[R26　管理並保護 AI 系統與其他業務應用程式之間的互動]
 
@@ -664,7 +664,7 @@ AI 系統的所有互動與網路通訊流程都必須記錄在案並取得核�
 
 :::
 
-<span id="r27" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r27" />
 
 :::note[R27　限制處理未受控管輸入之 AI 系統自動執行的動作]
 
@@ -674,7 +674,7 @@ AI 系統的所有互動與網路通訊流程都必須記錄在案並取得核�
 
 視 AI 系統的使用情境及其在業務面的關鍵性而定，可能適合將其部署於一個或多個專用環境中，不與其他業務應用程式共用。
 
-<span id="r28" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r28" />
 
 :::note[R28　將 AI 系統隔離於一個或多個專用技術環境中]
 
@@ -690,7 +690,7 @@ AI 系統上的操作必須以適當的精細程度記錄日誌，尤其是 AI �
 
 關於日誌記錄系統的架構，請參閱 ANSSI 針對此主題發布的通用指引 [[27](#ref-27)]。
 
-<span id="r29" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r29" />
 
 :::note[R29　記錄 AI 系統內執行的所有處理作業]
 
@@ -719,7 +719,7 @@ AI 系統上執行的所有處理，都應以適當的精細程度記錄於日�
 
 因此，審慎看待 AI 生成的程式碼很重要。
 
-<span id="r30" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r30" />
 
 :::note[R30　一律檢查 AI 生成的程式碼]
 
@@ -733,7 +733,7 @@ AI 生成的程式碼必須受到安全措施管控，以確保其不具危害�
 
 :::
 
-<span id="r31" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r31" />
 
 :::note[R31　限制在關鍵應用程式模組中使用 AI 生成程式碼]
 
@@ -747,7 +747,7 @@ AI 生成的程式碼必須受到安全措施管控，以確保其不具危害�
 
 :::
 
-<span id="r32" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r32" />
 
 :::note[R32　提升開發人員對 AI 生成程式碼相關風險的意識]
 
@@ -773,7 +773,7 @@ AI 生成的程式碼必須受到安全措施管控，以確保其不具危害�
 
 在風險分析中需額外考量的一項威脅，是對組織聲譽造成損害的可能性。
 
-<span id="r33" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r33" />
 
 :::note[R33　強化託管於網際網路上的 AI 服務之安全措施]
 
@@ -807,7 +807,7 @@ AI 生成的程式碼必須受到安全措施管控，以確保其不具危害�
 - 公司的契約、法律及財務資料；
 - IT secret，例如密碼或身分驗證 token（API 金鑰）。
 
-<span id="r34" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r34" />
 
 :::note[R34　不得將網際網路上的生成式 AI 工具用於涉及機敏資料的專業用途]
 
@@ -825,7 +825,7 @@ AI 生成的程式碼必須受到安全措施管控，以確保其不具危害�
 
 部分第三方生成式 AI 工具提供與辦公自動化工具或網際網路上一般業務應用程式的連接功能。組織必須特別注意生成式 AI 工具對組織業務資料的存取權限設定，包括：電子郵件、文件儲存區、程式碼儲存庫、音訊與視訊會議服務等。
 
-<span id="r35" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="r35" />
 
 :::note[R35　定期審查業務應用程式上生成式 AI 工具的權限設定]
 
@@ -879,199 +879,199 @@ AI 生成的程式碼必須受到安全措施管控，以確保其不具危害�
 
 ## 參考文獻 {#bibliography}
 
-<span id="ref-1" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-1" />
 
 [1] <em>BSI - Artificial Intelligence</em>.  
 Site institutionnel, BSI.  
 [https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Kuenstliche-Intelligenz/kuenstliche-intelligenz_node.html](https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Kuenstliche-Intelligenz/kuenstliche-intelligenz_node.html).
 
-<span id="ref-2" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-2" />
 
 [2] <em>CNIL - Intelligence artificielle (IA)</em>.  
 Site institutionnel, CNIL.  
 [https://www.cnil.fr/fr/intelligence-artificielle-ia](https://www.cnil.fr/fr/intelligence-artificielle-ia).
 
-<span id="ref-3" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-3" />
 
 [3] <em>NIST - Source Code Security Analyzers</em>.  
 Site institutionnel, NIST.  
 [https://www.nist.gov/itl/ssd/software-quality-group/source-code-security-analyzers](https://www.nist.gov/itl/ssd/software-quality-group/source-code-security-analyzers).
 
-<span id="ref-4" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-4" />
 
 [4] <em>OWASP - Source Code Analysis Tools</em>.  
 Technical report, OWASP.  
 [https://owasp.org/www-community/Source_Code_Analysis_Tools](https://owasp.org/www-community/Source_Code_Analysis_Tools).
 
-<span id="ref-5" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-5" />
 
 [5] <em>NCSC-UK - Secure development and deployment guidance</em>.  
 Site institutionnel, NCSC-UK, novembre 2018.  
 [https://www.ncsc.gov.uk/collection/developers-collection](https://www.ncsc.gov.uk/collection/developers-collection).
 
-<span id="ref-6" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-6" />
 
 [6] <em>ENISA - Artificial Intelligence Cybersecurity Challenges</em>.  
 Site institutionnel, ENISA, décembre 2020.  
 [https://www.enisa.europa.eu/publications/artificial-intelligence-cybersecurity-challenges](https://www.enisa.europa.eu/publications/artificial-intelligence-cybersecurity-challenges).
 
-<span id="ref-7" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-7" />
 
 [7] <em>ENISA - Securing Machine Learning Algorithms</em>.  
 Site institutionnel, ENISA, décembre 2021.  
 [https://www.enisa.europa.eu/publications/securing-machine-learning-algorithms](https://www.enisa.europa.eu/publications/securing-machine-learning-algorithms).
 
-<span id="ref-8" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-8" />
 
 [8] <em>CISA - Securing the software supply chain</em>.  
 Site institutionnel, CISA, août 2022.  
 [https://media.defense.gov/2022/Sep/01/2003068942/-1/-1/0/ESF_SECURING_THE_SOFTWARE_SUPPLY_CHAIN_DEVELOPERS.PDF](https://media.defense.gov/2022/Sep/01/2003068942/-1/-1/0/ESF_SECURING_THE_SOFTWARE_SUPPLY_CHAIN_DEVELOPERS.PDF).
 
-<span id="ref-9" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-9" />
 
 [9] <em>CNIL - IA : comment être en conformité avec le RGPD ?</em>  
 Site institutionnel, CNIL, avril 2022.  
 [https://www.cnil.fr/fr/intelligence-artificielle/ia-comment-etre-en-conformite-avec-le-rgpd](https://www.cnil.fr/fr/intelligence-artificielle/ia-comment-etre-en-conformite-avec-le-rgpd).
 
-<span id="ref-10" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-10" />
 
 [10] <em>NIST - Secure Software Development Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of Software Vulnerabilities</em>.  
 Site institutionnel, NIST, février 2022.  
 [https://csrc.nist.gov/pubs/sp/800/218/final](https://csrc.nist.gov/pubs/sp/800/218/final).
 
-<span id="ref-11" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-11" />
 
 [11] <em>CISA - Defending Continuous Integration/Continuous Delivery (CI/CD) Environments</em>.  
 Site institutionnel, CISA, juin 2023.  
 [https://media.defense.gov/2023/Jun/28/2003249466/-1/-1/0/CSI_DEFENDING_CI_CD_ENVIRONMENTS.PDF](https://media.defense.gov/2023/Jun/28/2003249466/-1/-1/0/CSI_DEFENDING_CI_CD_ENVIRONMENTS.PDF).
 
-<span id="ref-12" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-12" />
 
 [12] <em>DINUM - Le Cloud pour les administrations</em>.  
 Site institutionnel, DINUM, Mai 2023.  
 [https://www.numerique.gouv.fr/services/cloud/regles-doctrine/#contenu](https://www.numerique.gouv.fr/services/cloud/regles-doctrine/#contenu).
 
-<span id="ref-13" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-13" />
 
 [13] <em>Doctrine d'utilisation de l'informatique en nuage par l'État - Cloud au Centre</em>.  
 Site institutionnel, LEGIFRANCE, Mai 2023.  
 [https://www.legifrance.gouv.fr/download/pdf/circ?id=45446](https://www.legifrance.gouv.fr/download/pdf/circ?id=45446).
 
-<span id="ref-14" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-14" />
 
 [14] <em>NCSC-UK - Guidelines for secure AI system development</em>.  
 Site institutionnel, NCSC-UK, novembre 2023.  
 [https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development](https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development).
 
-<span id="ref-15" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-15" />
 
 [15] <em>NIST - Artificial Intelligence Risk Management Framework</em>.  
 Site institutionnel, NIST, janvier 2023.  
 [https://www.nist.gov/itl/ai-risk-management-framework](https://www.nist.gov/itl/ai-risk-management-framework).
 
-<span id="ref-16" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-16" />
 
 [16] <em>NIST - Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations</em>.  
 Site institutionnel, NIST, janvier 2024.  
 [https://csrc.nist.gov/pubs/ai/100/2/e2023/final](https://csrc.nist.gov/pubs/ai/100/2/e2023/final).
 
-<span id="ref-17" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-17" />
 
 [17] <em>Guideline for a healthy information system</em>.  
 Guide ANSSI-GP-042-EN v2.0, ANSSI, septembre 2017.  
 [https://cyber.gouv.fr/en/publications/guideline-healthy-information-system-42-measures](https://cyber.gouv.fr/en/publications/guideline-healthy-information-system-42-measures).
 
-<span id="ref-18" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-18" />
 
 [18] <em>Comprendre et anticiper les attaques DDoS</em>.  
 Guide Version 1.0, ANSSI, mars 2015.  
 [https://cyber.gouv.fr/guide-ddos](https://cyber.gouv.fr/guide-ddos).
 
-<span id="ref-19" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-19" />
 
 [19] <em>Security recommendations for TLS</em>.  
 Guide SDE-NT-035-EN v1.1, ANSSI, janvier 2017.  
 [https://cyber.gouv.fr/en/publications/security-recommendations-tls](https://cyber.gouv.fr/en/publications/security-recommendations-tls).
 
-<span id="ref-20" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-20" />
 
 [20] <em>Protection du potentiel scientifique et technique de la nation</em>.  
 Guide ANSSI-PA-049 v1.0, ANSSI, avril 2018.  
 [https://cyber.gouv.fr/guide-zrr](https://cyber.gouv.fr/guide-zrr).
 
-<span id="ref-21" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-21" />
 
 [21] <em>Recommendations to secure administration of IT systems</em>.  
 Guide ANSSI-PA-022-EN v2.0, ANSSI, avril 2018.  
 [https://cyber.gouv.fr/en/publications/recommendations-secure-administration-it-systems](https://cyber.gouv.fr/en/publications/recommendations-secure-administration-it-systems).
 
-<span id="ref-22" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-22" />
 
 [22] <em>Controlling the digital risk - The trust advantage</em>.  
 Guide ANSSI-PA-070-EN v1.0, ANSSI, novembre 2019.  
 [https://cyber.gouv.fr/en/publications/controlling-digital-risk-trust-advantage](https://cyber.gouv.fr/en/publications/controlling-digital-risk-trust-advantage).
 
-<span id="ref-23" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-23" />
 
 [23] <em>EBIOS Risk Manager - Methodological sheets</em>.  
 Guide ANSSI-PA-058-EN v1.0, ANSSI, novembre 2019.  
 [https://cyber.gouv.fr/en/digital-risk-management](https://cyber.gouv.fr/en/digital-risk-management).
 
-<span id="ref-24" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-24" />
 
 [24] <em>Recommandations pour la sécurisation de la mise en œuvre du protocole OpenID Connect</em>.  
 Guide ANSSI-PA-080 v1.0, ANSSI, septembre 2020.  
 [https://cyber.gouv.fr/guide-oidc](https://cyber.gouv.fr/guide-oidc).
 
-<span id="ref-25" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-25" />
 
 [25] <em>Recommandations relatives à l'interconnexion d'un système d'information à Internet</em>.  
 Guide ANSSI-PA-066 v3.0, ANSSI, juin 2020.  
 [https://cyber.gouv.fr/guide-interconnexion-si-internet](https://cyber.gouv.fr/guide-interconnexion-si-internet).
 
-<span id="ref-26" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-26" />
 
 [26] <em>Recommandations pour la mise en œuvre d'un site Web : maîtriser les standards de sécurité côté navigateur</em>.  
 Guide ANSSI-PA-009 v2.1, ANSSI, avril 2021.  
 [https://cyber.gouv.fr/guide-sites-web](https://cyber.gouv.fr/guide-sites-web).
 
-<span id="ref-27" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-27" />
 
 [27] <em>Recommandations de sécurité pour l'architecture d'un système de journalisation</em>.  
 Guide DAT-PA-012 v2.0, ANSSI, janvier 2022.  
 [https://cyber.gouv.fr/guide-journalisation](https://cyber.gouv.fr/guide-journalisation).
 
-<span id="ref-28" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-28" />
 
 [28] <em>Les essentiels - DevSecOps</em>.  
 Guide Version 1.0, ANSSI, février 2024.  
 [https://cyber.gouv.fr/publications/devsecops](https://cyber.gouv.fr/publications/devsecops).
 
-<span id="ref-29" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-29" />
 
 [29] <em>Recommandations de sécurité pour un système d'IA générative</em>.  
 Guide ANSSI-PA-102 v1.0, ANSSI, avril 2024.  
 [https://cyber.gouv.fr/guide-ia-generative](https://cyber.gouv.fr/guide-ia-generative).
 
-<span id="ref-30" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-30" />
 
 [30] <em>Instruction interministérielle n°901</em>.  
 Référentiel Version 1.0, ANSSI, janvier 2015.  
 [https://cyber.gouv.fr/ii901](https://cyber.gouv.fr/ii901).
 
-<span id="ref-31" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-31" />
 
 [31] <em>Prestataires d'audit de la sécurité des systèmes d'information. Référentiel d'exigences</em>.  
 Référentiel Version 2.1, ANSSI, octobre 2015.  
 [https://cyber.gouv.fr/referentiels-dexigences-pour-la-qualification](https://cyber.gouv.fr/referentiels-dexigences-pour-la-qualification).
 
-<span id="ref-32" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-32" />
 
 [32] <em>Instruction générale interministérielle n°1300</em>.  
 Référentiel, SGDSN, août 2021.  
 [https://cyber.gouv.fr/igi1300](https://cyber.gouv.fr/igi1300).
 
-<span id="ref-33" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="ref-33" />
 
 [33] <em>Prestataires de services d'informatique en nuage (SecNumCloud). Référentiel d'exigences</em>.  
 Référentiel Version 3.2, ANSSI, mars 2022.  

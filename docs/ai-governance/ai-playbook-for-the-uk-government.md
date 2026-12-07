@@ -69,13 +69,13 @@ AI 暨數位政府政務次長
 
 AI 是一個廣泛的領域，其研究與創新發展迅速，各界對其潛力與風險皆有諸多論述。您應該學習 AI 技術，以了解它能做什麼、不能做什麼，以及它可能帶來的風險。
 
-<span id="translator-note-1-ref" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="translator-note-1-ref" />
 
 目前的 AI 系統缺乏推理能力與情境感知 <sup>[[譯注 1]](#translator-note-1)</sup>，其限制會因您所使用的工具及其運作環境而異。AI 系統的準確度也無法獲得保證。您應該了解[如何安全且負責任地使用 AI 工具](#principle-2)，運用各種技術來提升其輸出的準確度與正確性，並建立相應的測試程序。
 
 您可以在「[認識 AI](#understanding-ai)」章節中進一步了解 AI 的定義及其能力。
 
-<span id="translator-note-1" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="translator-note-1" />
 
 <p style={{fontSize: '0.9em', color: 'var(--ifm-color-emphasis-700)'}}>譯注 1：本指引發布於 2025 年 2 月。此後，具推理能力的大型語言模型已有顯著進展，但其推理結果仍不穩定，也難以掌握使用者未提供的背景脈絡，因此使用時仍需人工判斷與查核。 <a href="#translator-note-1-ref" aria-label="回到正文">↩</a></p>
 
@@ -413,7 +413,7 @@ CDDO 於 2023 年及 2024 年針對 AI 所進行的跨政府使用者研究，�
 
 ##### 學習資源 {#learning-resources}
 
-<span id="translator-note-2-ref" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="translator-note-2-ref" />
 
 我們已推出一系列免費線上學習資源供所有公務員使用。<sup><a href="#translator-note-2">[譯注 2]</a></sup>這些資源涵蓋多項主題：
 
@@ -428,7 +428,7 @@ AI 課程可於[公務員學習平台](https://learn.civilservice.gov.uk/courses
 
 高階公務員，以及 Grade 7、Grade 6 職級人員亦可報名[數位卓越計畫](https://cddo.blog.gov.uk/2023/01/11/the-digital-excellence-programme/)中的 AI 課程。該計畫由 CDDO 與政府技能與課程組（GSCU）共同設計，旨在協助數位與資料專業以外的領導者成為政府數位轉型的先驅。
 
-<span id="translator-note-2" style={{display: 'block', scrollMarginTop: 'calc(var(--ifm-navbar-height) + 1rem)'}}></span>
+<Anchor id="translator-note-2" />
 
 <p style={{fontSize: '0.9em', color: 'var(--ifm-color-emphasis-700)'}}>譯注 2：原文所列學習資源係以英國公務員為對象。臺灣讀者可參閱數位發展部發布之<a href="https://moda.gov.tw/digital-affairs/digital-service/ai-resource/18248">《公部門人工智慧應用參考手冊》</a>，以及行政院人事行政總處<a href="https://elearn.hrd.gov.tw/mooc/index.php">「e等公務園+學習平臺」</a>等資源。 <a href="#translator-note-2-ref" aria-label="回到正文">↩</a></p>
 
@@ -1542,7 +1542,7 @@ LLM 讓詐騙者能夠輕鬆以不同語言（甚至是他們不會說的語言�
 
 ---
 
-<h4 id="identity-verification-using-image-and-vi" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>使用圖像與影片擷取技術進行身分驗證</h4>
+<AnchorH4 id="identity-verification-using-image-and-vi">使用圖像與影片擷取技術進行身分驗證</AnchorH4>
 
 **情境**
 
@@ -1578,7 +1578,7 @@ LLM 讓詐騙者能夠輕鬆以不同語言（甚至是他們不會說的語言�
 
 ---
 
-<h4 id="mlops-tools-used-with-default-configurat" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>使用預設組態的 MLOps 工具</h4>
+<AnchorH4 id="mlops-tools-used-with-default-configurat">使用預設組態的 MLOps 工具</AnchorH4>
 
 **情境**
 
@@ -1610,7 +1610,7 @@ AI 工具應該與所有其他第三方軟體一視同仁。即使僅用於實�
 
 ---
 
-<h4 id="llm-chatbot-on-a-government-website-full" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>政府網站上的 LLM 聊天機器人：完整聊天介面</h4>
+<AnchorH4 id="llm-chatbot-on-a-government-website-full">政府網站上的 LLM 聊天機器人：完整聊天介面</AnchorH4>
 
 **情境**
 
@@ -1650,7 +1650,7 @@ AI 工具應該與所有其他第三方軟體一視同仁。即使僅用於實�
 
 ---
 
-<h4 id="enterprise-ai-search-tool-summarising-em" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>企業 AI 搜尋工具摘要電子郵件</h4>
+<AnchorH4 id="enterprise-ai-search-tool-summarising-em">企業 AI 搜尋工具摘要電子郵件</AnchorH4>
 
 **情境**
 
@@ -1686,7 +1686,7 @@ AI 工具應該與所有其他第三方軟體一視同仁。即使僅用於實�
 
 ---
 
-<h4 id="developer-uses-llm-generated-code" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>開發人員使用 LLM 生成的程式碼</h4>
+<AnchorH4 id="developer-uses-llm-generated-code">開發人員使用 LLM 生成的程式碼</AnchorH4>
 
 **情境**
 
@@ -1864,21 +1864,21 @@ AI 品質保證確保 AI 服務符合服務水準要求，並提供該服務適�
 
 GOV.UK Chat 是一項試辦工具，利用相關網站內容來產生回應，旨在簡化使用者在 GOV.UK 超過 700,000 個頁面中的瀏覽流程，協助使用者找到所需資訊。該專案凸顯了審慎且分階段開發方法的重要性。從此原型中獲得的經驗，促使英國政府數位服務局（GDS）將重心放在提升系統準確度上，目標是在達到準確度門檻的前提下，推出有限範圍的公開試辦。
 
-<h4 id="our-tool-and-the-problem-it-solves" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>我們的工具及其解決的問題</h4>
+<AnchorH4 id="our-tool-and-the-problem-it-solves">我們的工具及其解決的問題</AnchorH4>
 
 GOV.UK Chat 採用檢索增強生成（RAG）方法，讓使用者能以自然語言查詢的方式與 GOV.UK 內容互動。我們偏好採用 RAG 方法而非微調 LLM，因為 GOV.UK 的內容會定期更新，包括修改既有內容與發布新頁面。GOV.UK Chat 的初始版本旨在測試如何改善使用者與網站的互動體驗。我們選擇「商業」作為焦點領域，因為這對使用者而言較為複雜，涉及許多不同部門的政策與內容。
 
-<h4 id="project-development" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>專案開發</h4>
+<AnchorH4 id="project-development">專案開發</AnchorH4>
 
 本專案透過一系列分階段實驗進行管理，每個階段歷時約兩週，聚焦於迭代開發與評估。此方法有助於進行受控實驗並快速收集資料，以利系統精進。
 
-<h4 id="measuring-success" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>衡量成效</h4>
+<AnchorH4 id="measuring-success">衡量成效</AnchorH4>
 
 GOV.UK Chat 的成效採用多面向方法進行評估，以確保其回應的可靠性與準確度。來自 GOV.UK 及跨政府部門的內容設計師對系統產生的答案進行評估，包括探索 GOV.UK Chat 如何處理使用者查詢、理解問題背後的意圖，以及檢索相關 GOV.UK 頁面以生成回應。
 
 接著由專家評估所提問題的適當性、系統對問題的詮釋，以及所提供答案的事實準確度與完整性。
 
-<h4 id="value-delivered" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>交付的價值</h4>
+<AnchorH4 id="value-delivered">交付的價值</AnchorH4>
 
 GOV.UK Chat 在受控環境中由數百位使用者透過特定的專屬登入連結（magic link）存取測試。回饋顯示使用者偏好 GOV.UK Chat 而非傳統的搜尋與導覽方式，凸顯了直接問答系統的便利性，尤其對於有較複雜問題的使用者而言更是如此。
 
@@ -1886,13 +1886,13 @@ GOV.UK Chat 在受控環境中由數百位使用者透過特定的專屬登入�
 
 使用後會向使用者發送滿意度調查。值得注意的是，近 70% 的使用者認為聊天機器人的回應有用，約 65% 對其使用體驗感到滿意。這項實驗的主要價值在於我們從以下過程中學到的經驗：觀察使用者互動、了解所提出的查詢類型與常見的失效模式，以及評估將此類系統更廣泛整合至 GOV.UK 的可行性。
 
-<h4 id="technologies" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>技術</h4>
+<AnchorH4 id="technologies">技術</AnchorH4>
 
 GOV.UK Chat 的開發以一系列現代雲端與 AI 技術為基礎，主要託管於 Google Cloud。這項選擇並非唯一方案，類似的架構同樣可以在其他功能對等的雲端服務上有效實作。
 
 系統於答案生成部分直接呼叫 OpenAI 的應用程式介面（API）來驅動，運用其先進的生成式 LLM 進行動態答案生成。此外，我們使用了 [Qdrant 向量儲存庫](https://qdrant.tech/)，以促進高效的資料檢索與管理，並支援 RAG 方法的運作。
 
-<h4 id="challenges-and-solutions" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>挑戰與解決方案</h4>
+<AnchorH4 id="challenges-and-solutions">挑戰與解決方案</AnchorH4>
 
 必須認知到生成式 AI 領域的技術正在快速演進。當 GOV.UK Chat 系統最初構思與開發時（2023 年 7 月），可用的相關技術選項相對有限。
 
@@ -1902,7 +1902,7 @@ GOV.UK Chat 的開發以一系列現代雲端與 AI 技術為基礎，主要託�
 
 若要將 GOV.UK Chat 擴充為完整的正式上線試辦，一大挑戰將是品質保證。我們在第一階段所使用的技術高度仰賴人工作業，難以規模化。我們認為解決方案是建置一個經過品質評估的問題知識庫，藉此開發出半自動化的品質保證機制。
 
-<h4 id="example-ethical-legal-and-security-consi" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>倫理、法律與資安考量範例</h4>
+<AnchorH4 id="example-ethical-legal-and-security-consi">倫理、法律與資安考量範例</AnchorH4>
 
 我們實施了防護措施以保護使用者隱私並防止上傳個人資料。我們遵循英國資料保護法規並進行了完整的資料保護影響評估，從 LLM 可存取的 GOV.UK 頁面中移除所有個人資料。此外，我們與來自 CDDO、Number 10DS 及 i.AI 的資安專家合作，透過「紅隊演練」（red teaming）來識別並緩解系統弱點，強化我們對負責任且具資安防護的技術部署之承諾。更多詳情請參閱 [GOV.UK Chat 部落格](https://insidegovuk.blog.gov.uk/2024/01/18/the-findings-of-our-first-generative-ai-experiment-gov-uk-chat/)。
 
@@ -1916,7 +1916,7 @@ GOV.UK Chat 的開發以一系列現代雲端與 AI 技術為基礎，主要託�
 
 後續的一輪線上測試針對即時查詢提供了更多關於準確度的洞察，同時也幫助我們檢視工具的對話記憶功能。在遠端測試期間，來自內容設計社群的內部使用者透過 GOV.UK Chat 搜尋資訊，以協助一位虛構的使用者規劃創業事宜。互動結束後，參與者填寫了一份關於使用體驗的簡短問卷。我們分析了測試工作階段的錄影，並將這些資料與問卷回覆進行三角驗證。
 
-<h4 id="project-development-2" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>專案開發</h4>
+<AnchorH4 id="project-development-2">專案開發</AnchorH4>
 
 我們與已經在經營事業的使用者，以及即將創業的使用者合作進行研究。測試分為兩個階段進行。首先，我們進行了一項質性研究，結合訪談與 GOV.UK Chat 原型的易用性測試。這讓我們得以探索使用者對 AI 工具的態度與經驗，蒐集對我們工具的回饋，並進一步評估準確度。
 
@@ -1924,11 +1924,11 @@ GOV.UK Chat 的開發以一系列現代雲端與 AI 技術為基礎，主要託�
 
 擴大規模的測試是重要的一步。擁有大量資料集進行分析，為我們評估準確度的方式增添了份量與信心。這也提供了機會來檢視使用者通常可能會提出的問題類型，以及更重要的是，這些問題的措辭方式。這有助於我們了解使用者在表述問題時需要多大程度的輔助。最後，擴大規模的測試讓我們能夠將對準確度的理解與使用者對工具使用體驗的回饋結合起來。
 
-<h4 id="value-delivered-2" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>交付的價值</h4>
+<AnchorH4 id="value-delivered-2">交付的價值</AnchorH4>
 
 整體而言，69% 的使用者認為該工具有用或非常有用。我們也達到了 80% 的準確度門檻。
 
-<h4 id="challenges-and-solutions-2" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>挑戰與解決方案</h4>
+<AnchorH4 id="challenges-and-solutions-2">挑戰與解決方案</AnchorH4>
 
 我們的研究方法源於在向使用者展示 LLM 之前，安全且負責任地進行測試的理念。然而，這是一種勞力密集的方法。每次調查都需要我們在探索使用者體驗的同時量化準確度，有時還會揭示關於工具價值主張的更廣泛洞察。
 
@@ -1940,7 +1940,7 @@ GOV.UK Chat 的開發以一系列現代雲端與 AI 技術為基礎，主要託�
 
 英國皇家商業服務局（CCS）利用支出資料與客戶市場區隔資料，建立了一套採購協議推薦系統。我們的目標是透過考量客戶過往的採購活動，以及同一市場領域其他同業機構的活動，為客戶推薦相關協議。此系統的靈感來自 Netflix 等公司所使用的技術，根據使用者的歷史資料提供智慧化且個人化的推薦。
 
-<h4 id="our-tool-and-the-problem-it-solves-2" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>我們的工具及其解決的問題</h4>
+<AnchorH4 id="our-tool-and-the-problem-it-solves-2">我們的工具及其解決的問題</AnchorH4>
 
 當客戶使用我們數百個協議標項之一來採購產品與服務時，供應商會提供該筆交易的相關資料。隨著時間推移，我們將這些提交的資料彙整為客戶與產品互動的歷史資料集。
 
@@ -1948,29 +1948,29 @@ GOV.UK Chat 的開發以一系列現代雲端與 AI 技術為基礎，主要託�
 
 此推薦系統著重於協助客戶探索新協議，以每位客戶尚未接觸過的協議形式產生推薦，讓客戶得以了解他們原本可能不知道或無法自行找到的相關協議。
 
-<h4 id="project-development-3" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>專案開發</h4>
+<AnchorH4 id="project-development-3">專案開發</AnchorH4>
 
 在尚未有可供推薦服務使用的線上數位平台之前，我們採用此組態，讓一個小型團隊得以利用歷史資料快速開發試辦方案，並透過電子郵件行銷或在與客戶對談時將推薦內容提供給客戶。當此平台就緒後，新的挑戰隨之出現，包括如何確保推薦服務的持續性，以及如何透過在數位服務中衡量使用者與推薦內容的互動，建立更豐富的回饋迴圈。
 
-<h4 id="measuring-success-2" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>衡量成效</h4>
+<AnchorH4 id="measuring-success-2">衡量成效</AnchorH4>
 
 一部分客戶收到了相關推薦，另一組人數相當的對照組則未收到推薦。根據這些推薦採取行動的結果，相較於對照組，這些客戶所使用的不重複協議平均數量有所增加。這是因為我們讓客戶認識了超出其目前使用範圍的新協議。
 
-<h4 id="value-delivered-3" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>交付的價值</h4>
+<AnchorH4 id="value-delivered-3">交付的價值</AnchorH4>
 
 我們現在有潛力為更多客戶提供採購協議推薦。過去這項服務僅限於擁有專屬客戶經理（具備專業客戶知識）的客戶才能獲得。最終目標是將此系統整合至線上數位平台，讓客戶能在方便的時間自行取得推薦。
 
-<h4 id="technologies-2" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>技術</h4>
+<AnchorH4 id="technologies-2">技術</AnchorH4>
 
 我們用來建置此工具的演算法以 [TensorFlow Recommenders](https://www.tensorflow.org/recommenders) 為基礎，採用「雙塔」神經網路（NN）架構。這是現代推薦系統中廣受歡迎的架構。在訓練流程中，每個神經網路會學習交易情境與候選產品的嵌入向量（embeddings），使這些嵌入向量的組合能與訓練資料中所觀察到的該情境與候選項目之間的關聯性相對應。如此一來，便能對任意數量的潛在候選項目進行嵌入運算，再根據與特定情境的數學距離進行排序，從而產生推薦結果。
 
-<h4 id="challenges-and-solutions-3" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>挑戰與解決方案</h4>
+<AnchorH4 id="challenges-and-solutions-3">挑戰與解決方案</AnchorH4>
 
 客戶與產品互動的離線歷史資料可用於重建客戶隨時間推移的購買行為，並將其與系統產生的推薦結果進行比較。然而，這些簡單的離線「命中」指標在探索情境中可能存在缺陷。
 
 在我們的互動資料集中，客戶通常使用相同的產品，僅有些許變化。因此，在探索面向上，未能「命中」客戶下一次實際互動的產品，不一定代表表現不佳，因為我們的目標正是預測客戶尚未接觸過的產品。這在僅使用離線資料評估以探索為基礎的推薦系統效能時，會帶來相當的挑戰。
 
-<h4 id="example-ethical-legal-and-security-consi-2" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>倫理、法律與資安考量範例</h4>
+<AnchorH4 id="example-ethical-legal-and-security-consi-2">倫理、法律與資安考量範例</AnchorH4>
 
 由於我們的客戶組織為法律實體而非個人，因此在產生推薦時不會使用個人資料。此外，我們以客觀的過往行為作為依據來產生推薦，僅供客戶組織參考。
 
@@ -1978,35 +1978,35 @@ GOV.UK Chat 的開發以一系列現代雲端與 AI 技術為基礎，主要託�
 
 英國外交部旗下機構（FCDO Services）開發了一套 AI 驅動的數位機敏性審查工具組。此工具組使各部門能夠以一致且符合資安要求的方式選取、審查及移轉數位紀錄，以永久保存於英國國家檔案館（The National Archives, TNA），符合《[公共紀錄法](https://www.nationalarchives.gov.uk/information-management/legislation/public-records-act/)》（Public Records Act）的要求。
 
-<h4 id="our-toolset-and-the-problem-it-solves" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>我們的工具組及其解決的問題</h4>
+<AnchorH4 id="our-toolset-and-the-problem-it-solves">我們的工具組及其解決的問題</AnchorH4>
 
 數位機敏性審查工具組運用 AI 大幅提升數位紀錄審查與移轉的效率、成效，並降低風險。數位紀錄存在若干風險，因為紀錄中隱藏的資料往往包含機敏內容。例如，將裁切後的圖像插入文件中是常見做法，但使用者可能未意識到原始未裁切的圖像仍然存在且容易被還原。
 
 由於受過訓練的機敏性審查人員供給有限，我們的工具組協助各部門偵測此類問題，並更妥善地應對日益增長的數位紀錄數量與複雜度。縮減數位資料量的技術，例如短期性紀錄識別、重複紀錄識別及分群，對此程序至關重要。因此，我們針對數位紀錄移轉所涉及的每個階段設計了專屬解決方案。
 
-<h4 id="project-development-4" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>專案開發</h4>
+<AnchorH4 id="project-development-4">專案開發</AnchorH4>
 
 為了開發此專案，我們依據 [ISO 44001](https://www.iso.org/standard/72798.html) 成立了 Team Cicero 作為協作工作機制。這使我們得以與業界及雪菲爾大學、格拉斯哥大學及拉夫堡大學的專業合作夥伴攜手合作，這些大學在終身機器學習技術等主題上進行前瞻研究。
 
 我們根據非結構化資料（通常稱為「數位堆積」）的數量與複雜度來定義目標成果，並確立了一系列挑戰。從一開始就將技術與使用者整合至單一系統納入考量，同時也考慮了商業授權機制。我們決定盡可能採用現成軟體，並確保系統採模組化設計，使其易於升級。
 
-<h4 id="measuring-success-3" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>衡量成效</h4>
+<AnchorH4 id="measuring-success-3">衡量成效</AnchorH4>
 
 我們的兩項關鍵指標為：在不變更紀錄選取政策的前提下，針對特定數量與複雜度達成目標風險胃納所需的機敏性審查人員數量，以及機敏內容遭公開的風險。
 
 若沒有這項技術，我們將需要額外增加超過 100 名營運團隊成員（包括機敏性審查人員），才能滿足單一政府部門的數位審查與移轉需求。此外，為了應對需要審查的大量數位紀錄，我們需要一套運作速度至少比同等紙本審查系統快一個數量級的系統。
 
-<h4 id="value-delivered-4" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>交付的價值</h4>
+<AnchorH4 id="value-delivered-4">交付的價值</AnchorH4>
 
 我們已能以僅 10% 的機敏性審查工作量處理紀錄，並將機敏內容遭公開的風險降低至遠低於未使用此技術時所能達到的水準。
 
-<h4 id="challenges-and-solutions-4" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>挑戰與解決方案</h4>
+<AnchorH4 id="challenges-and-solutions-4">挑戰與解決方案</AnchorH4>
 
 機器學習技術需要大量範例來訓練模型，但迄今實際經過遮蔽處理的素材數量有限。在選定進行審查的紀錄中，通常不到 1% 的文件需要進行任何遮蔽處理。這對機器學習的應用構成了統計上的限制，因為盡可能取得最大量的機敏素材是發揮系統最大潛力的關鍵。
 
 不同技術更適用於不同的《[資訊自由法](https://www.legislation.gov.uk/ukpga/2000/36/contents)》（Freedom of Information Act）豁免類別，這一事實進一步加劇了上述問題。例如，涉及國際關係的機敏性與涉及個人資訊的機敏性在本質上截然不同。不同部門採用不同政策，也降低了具統計顯著性之數量的可取得性。政策範例包括重複內容、短期性內容及機敏內容的定義。
 
-<h4 id="example-ethical-legal-and-security-consi-3" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>倫理、法律與資安考量範例</h4>
+<AnchorH4 id="example-ethical-legal-and-security-consi-3">倫理、法律與資安考量範例</AnchorH4>
 
 我們的系統符合不同部門所要求的資安考量，且我們已考慮了若干法律與倫理議題。例如，這些技術目前僅用於輔助人類決策，而我們的審查人員均經過完整教育訓練，了解其工作中涉及的倫理與法律層面。該技術增強了審查人員處理更大量素材的能力，使其得以處理在缺乏技術支援下原本無法應對的工作量，但並未免除或取代審查人員的責任。
 
@@ -2016,7 +2016,7 @@ GOV.UK Chat 的開發以一系列現代雲端與 AI 技術為基礎，主要託�
 
 本專案專注於開發一項工具，協助同仁尋找組織內其他團隊已完成的使用者研究。
 
-<h4 id="our-tool-and-the-problem-it-solves-3" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>我們的工具及其解決的問題</h4>
+<AnchorH4 id="our-tool-and-the-problem-it-solves-3">我們的工具及其解決的問題</AnchorH4>
 
 我們的工具讓使用者能夠上傳及搜尋使用者研究。使用者可將使用者研究上傳至我們的資料庫，系統隨後透過應用程式介面（API）使用商用 LLM 進行摘要。使用者可在確認送出前，檢閱並編輯 AI 產生的摘要。經以使用者為中心的設計營運團隊審核後，研究摘要即發布於工具上。使用者可透過自然語言查詢此資料庫，查詢內容由同一個 API 進行解讀。
 
@@ -2028,19 +2028,19 @@ GOV.UK Chat 的開發以一系列現代雲端與 AI 技術為基礎，主要託�
 
 系統接著會向使用者呈現研究摘要，以及發布團隊的相關聯絡人。
 
-<h4 id="project-development-5" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>專案開發</h4>
+<AnchorH4 id="project-development-5">專案開發</AnchorH4>
 
 我們與一家專精於 AI 的商業夥伴合作，歷時 13 週開發出此工具。該工具目前正處於封閉測試（private beta）階段。我們採用典型的敏捷開發方法，並於整個流程中持續進行使用者研究與測試。
 
-<h4 id="measuring-success-4" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>衡量成效</h4>
+<AnchorH4 id="measuring-success-4">衡量成效</AnchorH4>
 
 我們透過一系列關鍵績效指標（KPI）來衡量該工具的成效，包含使用量、上傳量、搜尋次數、搜尋查詢內容、滿意度與完成率。我們亦進行使用者研究，以評估其易用性以及回應原始使用者需求的有效性。
 
-<h4 id="value-delivered-5" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>交付的價值</h4>
+<AnchorH4 id="value-delivered-5">交付的價值</AnchorH4>
 
 我們的工具使使用者研究成果更易於搜尋與檢視。若我們能在資訊治理規範的範圍內，進一步精進該工具的摘要功能，將能為使用者研究員節省大量時間，並將相關研究被忽略或重複工作的風險降至最低。
 
-<h4 id="challenges-and-solutions-5" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>挑戰與解決方案</h4>
+<AnchorH4 id="challenges-and-solutions-5">挑戰與解決方案</AnchorH4>
 
 該工具利用 API 透過 LLM 來摘要資訊。其限制與不足之處包括：AI 目前無法總是正確識別特定研究產出中的所有章節，因此需要使用者自行補充遺漏的部分。
 
@@ -2050,7 +2050,7 @@ GOV.UK Chat 的開發以一系列現代雲端與 AI 技術為基礎，主要託�
 
 我們在工具運作上本質上依賴第三方 API。在早期原型開發階段，我們曾嘗試在內部執行自建的 LLM，但在有限的開發時間內，產出結果的品質不夠理想。此方向未來可進一步探索。
 
-<h4 id="example-ethical-legal-and-security-consi-4" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>倫理、法律與資安考量範例</h4>
+<AnchorH4 id="example-ethical-legal-and-security-consi-4">倫理、法律與資安考量範例</AnchorH4>
 
 開發一套彙整與查詢使用者研究的工具，並採用商用 LLM 提供摘要與搜尋功能，需要審慎考量倫理與資安議題。從倫理角度而言，我們考量了 AI 生成摘要可能產生的準確度與偏見問題，這些問題可能影響使用者研究的完整性。
 
@@ -2062,15 +2062,15 @@ GOV.UK Chat 的開發以一系列現代雲端與 AI 技術為基礎，主要託�
 
 身為 NHS.UK 網站的經營者，我們需要審核數十萬筆英國國民保健署（NHS）服務評論，確保這些評論符合我們在個人資訊、辱罵言論、歧視言論及其他政策方面的準則。來自 NHS England 的資料科學家運用自然語言處理（NLP）技術，建置客製化模型來實作我們的政策，將評論審核程序自動化。
 
-<h4 id="our-tool-and-the-problem-it-solves-4" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>我們的工具及其解決的問題</h4>
+<AnchorH4 id="our-tool-and-the-problem-it-solves-4">我們的工具及其解決的問題</AnchorH4>
 
 我們開發了一套 AI 工具，能自動辨識包含以下內容的評論：自殺及自我傷害意念的內容；應該以正式申訴而非評論方式處理的嚴重問題；不雅用語；電子郵件地址；人物描述；姓名；全大寫文字；URL；以及未描述實際經驗的文字。我們的 AI 解決方案具備可擴展性與可追蹤性，速度快且運作成本低，並因評論審核更加迅速且一致，進而提升了使用者體驗。
 
-<h4 id="project-development-6" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>專案開發</h4>
+<AnchorH4 id="project-development-6">專案開發</AnchorH4>
 
 為執行本專案，我們部署了一支跨領域團隊。初期，我們在 Flask 應用程式上開發該工具，採用命名實體辨識（Named Entity Recognition）、詞性標記、查表及簡單的正規表示式規則。這個階段有助於建立穩健的架構，並與該工具即將部署的 NHS.UK 平台進行整合。隨後，我們開發了更複雜的機器學習（ML）模型，這些模型需要高品質的訓練資料，以及充分的時間來進行訓練、測試與評估。
 
-<h4 id="measuring-success-5" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>衡量成效</h4>
+<AnchorH4 id="measuring-success-5">衡量成效</AnchorH4>
 
 我們透過以下面向衡量 AI 解決方案的成效：解決方案成本的降低、審核時間的縮短，以及不可發布評論比例的減少。我們的 ML 模型也透過以下方式進行測試：
 
@@ -2078,21 +2078,21 @@ GOV.UK Chat 的開發以一系列現代雲端與 AI 技術為基礎，主要託�
 - 人工複查（clerical review）：針對偽陽性與偽陰性結果進行更深入的審查。這使我們得以理解模型表現不佳的邊界案例，並找出微調的機會
 - 非功能性測試：指標包含延遲、吞吐量及運算資源的啟動時間。這些測試讓我們了解在各種可能情境與極端情境下，服務是否會出現效能下降的情況，同時也讓我們能向產品負責人保證該解決方案適合投入使用
 
-<h4 id="value-delivered-6" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>交付的價值</h4>
+<AnchorH4 id="value-delivered-6">交付的價值</AnchorH4>
 
 AI 技術的使用消除了對第三方內容審核服務的需求，不僅降低了成本、提高了準確度，還透過自動化實現了審核作業的可擴展性。此外，從評論提交到發布的時間也因此縮短，改善了病患回饋。AI 系統提供的即時回饋使已發布評論的比例提升、遭拒評論的數量減少，並讓 NHS 團隊未來能根據需求輕鬆新增審核規則，同時據此審查所有留言。
 
-<h4 id="technologies-3" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>技術</h4>
+<AnchorH4 id="technologies-3">技術</AnchorH4>
 
 自動審核軟體以 Python 撰寫，託管於我們的虛擬私有雲服務上。其架構由一個 Flask 應用程式組成，負責處理 API 呼叫及傳送至託管機器學習推論模型的酬載。API 呼叫會將內容傳遞給模型，模型則回傳 JSON 酬載，告知 NHS.UK 系統應如何處理該內容。該工具結合使用了正規表示式（regex）與自然語言處理方法，以及 BERT、詞袋模型（bag of words）和 MNET 等預訓練嵌入模型。
 
-<h4 id="challenges-and-solutions-6" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>挑戰與解決方案</h4>
+<AnchorH4 id="challenges-and-solutions-6">挑戰與解決方案</AnchorH4>
 
 這些技術在 NHS 中的應用尚不普及，我們必須摸索如何為包含 AI 的解決方案完成簽核。解決方案的模組化特性在此發揮了助益，因為我們得以為元件界定風險並逐一簽核，最後再對整體解決方案進行統一簽核。
 
 AI 模型的機率性質需要清楚的說明與嚴謹的測試，以確保我們不會對服務引入額外的風險。此外，其中一個模型面臨訓練資料不足的挑戰，因為它針對的是一個較不常見的評論拒絕原因（弱勢者保護疑慮，safeguarding）。我們透過使用 NLP 工具產生合成資料來擴充資料集，解決了這個問題，這些合成資料隨後經由專業審核人員驗證，以確保其品質與相關性。
 
-<h4 id="example-ethical-legal-and-security-consi-5" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}}>倫理、法律與資安考量範例</h4>
+<AnchorH4 id="example-ethical-legal-and-security-consi-5">倫理、法律與資安考量範例</AnchorH4>
 
 我們的產品涉及處理使用者回饋，其中可能包含個人或機敏資訊。這要求我們在整體專案生命週期中，特別關注倫理、法律及資安議題。我們的資料處理符合《2018 年資料保護法》的規定。
 
