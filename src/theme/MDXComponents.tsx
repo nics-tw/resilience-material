@@ -8,6 +8,8 @@
 import React, {type ReactNode} from 'react';
 import MDXComponents from '@theme-original/MDXComponents';
 import useBrokenLinks from '@docusaurus/useBrokenLinks';
+import Recommendation from '@site/src/components/Recommendation';
+import Box from '@site/src/components/Box';
 
 // 非標題位置的跳轉目標；scrollMarginTop 用來避開固定在頁首的 navbar
 function Anchor({id}: {id: string}): ReactNode {
@@ -39,4 +41,6 @@ export default {
   ...MDXComponents,
   Anchor,
   AnchorH4,
+  Recommendation,
+  Box,
 };

@@ -432,14 +432,16 @@ AI 課程可於[公務員學習平台](https://learn.civilservice.gov.uk/courses
 
 <p style={{fontSize: '0.9em', color: 'var(--ifm-color-emphasis-700)'}}>譯注 2：原文所列學習資源係以英國公務員為對象。臺灣讀者可參閱數位發展部發布之<a href="https://moda.gov.tw/digital-affairs/digital-service/ai-resource/18248">《公部門人工智慧應用參考手冊》</a>，以及行政院人事行政總處<a href="https://elearn.hrd.gov.tw/mooc/index.php">「e等公務園+學習平臺」</a>等資源。 <a href="#translator-note-2-ref" aria-label="回到正文">↩</a></p>
 
-:::note[實務建議]
+---
+
+**實務建議**
 
 - [ ] 充分利用現有的訓練資源，包括[公務員學習平台](https://learn.civilservice.gov.uk/courses/3TI2CaGVQ8y8Gx06k-0Qsg)上的資源。
 - [ ] 組建具備所需一切專業知識與支援的跨領域團隊。
 - [ ] 運用多元的人才招募策略，並提升團隊中現有數位與資料專業人員的技能。
 - [ ] 考慮為資料、分析及數位專業人員提供沙箱與安全空間，讓他們能在符合資安要求的情況下進行 AI 實驗。
 
-:::
+---
 
 #### 協同合作 {#working-collaboratively}
 
@@ -497,14 +499,16 @@ AI 課程可於[公務員學習平台](https://learn.civilservice.gov.uk/courses
 - 了解隱私與資料倫理
 - 能以非技術性語言，從使用者角度說明 AI 系統
 
-:::note[實務建議]
+---
+
+**實務建議**
 
 - [ ] 請參閱[《英國政府數位服務設計手冊》中有關使用者研究的章節](https://www.gov.uk/service-manual/user-research)。
 - [ ] 從一開始就讓您組織內的使用者研究員參與專案，以便在規劃 AI 解決方案的支援方式時，就將研究與評估納入其中。
 - [ ] 與使用者研究員合作，在產品或服務中設計持續評估 AI 模型滿足使用者需求成效的方式。
 - [ ] 請參閱附錄案例「[GOV.UK Chat：為 AI 產品進行使用者研究](#gov-uk-chat-doing-user-research-for-ai-p)」。
 
-:::
+---
 
 #### 辨識 AI 使用情境 {#identifying-use-cases-for-ai}
 
@@ -533,14 +537,16 @@ AI 課程可於[公務員學習平台](https://learn.civilservice.gov.uk/courses
 
 請依循「[安全且負責任地使用 AI](#using-ai-safely-and-responsibly)」章節中的原則，檢視您的使用情境是否涉及與偏見、公平性、透明度、隱私或人權相關的重大風險。
 
-:::note[實務建議]
+---
+
+**實務建議**
 
 - [ ] 為您的 AI 應用設定明確的目標，並確保這些目標與您所在組織的 AI 發展路線圖保持一致。
 - [ ] 選擇能夠滿足明確需求並符合 AI 能力的使用情境。
 - [ ] 了解其他政府機關正在考慮哪些使用情境。
 - [ ] 了解 AI 的限制並避免高風險使用情境，同時考量[安全且負責任地使用 AI](#using-ai-safely-and-responsibly) 的原則。
 
-:::
+---
 
 #### 建立 AI 支援架構 {#creating-the-ai-support-structure}
 
@@ -565,13 +571,15 @@ AI 課程可於[公務員學習平台](https://learn.civilservice.gov.uk/courses
 - 審查與變更流程：提供員工充足的時間、資訊與工具，以辨識並因應變革流程中浮現的風險
 - 備援流程：確保在必須回復變更及／或終止 AI 系統時，關鍵功能與服務仍能維持運作
 
-:::note[實務建議]
+---
+
+**實務建議**
 
 - [ ] 根據您組織的 AI 成熟度與導入程度，辨識所需的支援架構，或重新利用已為其他技術建立的既有支援架構。
 - [ ] 設計適當的方法來蒐集機會並排定優先順序，以可行性與業務價值為評估基礎。
 - [ ] 擬定溝通策略，與更廣泛的領導者及員工社群互動，說明 AI、展示推動進展，並降低對變革的抗拒。
 
-:::
+---
 
 ### 採購 AI {#buying-ai}
 
@@ -713,7 +721,9 @@ CCS 針對每項協議提供專屬的買方指引，詳細說明每個步驟，�
 - 《[供應商資料倫理要求檢核表](https://assets.crowncommercial.gov.uk/wp-content/uploads/Data-ethics-requirements-for-suppliers-template.pdf)》：有助於緩解偏見，同時確保開發團隊的多元性、透明度與可詮釋性，以及結果的可解釋性
 - 《[公部門契約](https://www.gov.uk/government/collections/the-public-sector-contract)》（PSC）：包含與智慧財產權、資料保護，以及平等、多元與人權相關的條款
 
-:::note[實務建議]
+---
+
+**實務建議**
 
 - [ ] 從一開始就讓採購同仁參與。理解並運用現有指引。
 - [ ] 理解並運用既有的採購途徑，包括框架協議、DPS 與 MoU。
@@ -721,7 +731,7 @@ CCS 針對每項協議提供專屬的買方指引，詳細說明每個步驟，�
 - [ ] 尋求採購同仁的支援，以協助掌握不斷演變的市場、法規與政策情勢。
 - [ ] 確保您的採購符合倫理原則。
 
-:::
+---
 
 ## 安全且負責任地使用 AI {#using-ai-safely-and-responsibly}
 
@@ -777,7 +787,9 @@ CCS 針對每項協議提供專屬的買方指引，詳細說明每個步驟，�
 
 更多與安全性、資安及穩健性相關的主題，將於「[資料保護與隱私](#data-protection-and-privacy)」及「[資安](#security)」章節中進一步說明。
 
-:::note[實務建議]
+---
+
+**實務建議**
 
 - [ ] 為 AI 系統建立效能指標，以衡量模型輸出的準確度。
 - [ ] 在各種情境下測試您的系統，包括極端或罕見潛在事件的情境。
@@ -785,7 +797,7 @@ CCS 針對每項協議提供專屬的買方指引，詳細說明每個步驟，�
 - [ ] 充分利用現有的訓練資源，包括公務員學習平台上的[風險和倫理課程](https://learn.civilservice.gov.uk/courses/f7Sf3JPkTQiwYgr2qatDEw)。
 - [ ] 請參閱附錄案例「[GOV.UK Chat：為 AI 產品進行使用者研究](#gov-uk-chat-doing-user-research-for-ai-p)」。
 
-:::
+---
 
 #### 透明度與可解釋性 {#transparency-and-explainability}
 
@@ -820,7 +832,9 @@ CCS 針對每項協議提供專屬的買方指引，詳細說明每個步驟，�
 - [英國資訊專員辦公室（ICO）](https://ico.org.uk/)也為政府機關提供 AI 稽核諮詢與支援。如需更多資訊，請參閱《[ICO 稽核指南：AI 稽核](https://ico.org.uk/media/for-organisations/documents/4022651/a-guide-to-ai-audits.pdf)》（A guide to ICO Audit: Artificial Intelligence (AI) Audits）。
 - 《[以 AI 做成決策的說明指引](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/explaining-decisions-made-with-artificial-intelligence/)》（Explaining decisions made with AI guidance），是由[艾倫‧圖靈研究所](https://www.turing.ac.uk/)（The Alan Turing Institute）與英國資訊專員辦公室共同制定的英國國家 AI 可解釋性指引。該指引詳細說明了 6 種解釋類型以及文件記錄流程。
 
-:::note[實務建議]
+---
+
+**實務建議**
 
 - [ ] 使用既有標準及紀錄機制（例如 [ATRS](https://www.gov.uk/government/collections/algorithmic-transparency-recording-standard-hub)）向一般大眾傳達 AI 解決方案的相關資訊。若您的工具直接或間接部署於決策流程中，則 ATRS 尤為重要。
 - [ ] 當 AI 被用於產製內容、與民眾互動，或用於影響民眾的決策流程時，應清楚標示。
@@ -830,7 +844,7 @@ CCS 針對每項協議提供專屬的買方指引，詳細說明每個步驟，�
 - [ ] 盡可能使模型輸出具備可解釋性，並避免在可解釋性至關重要的領域，使用較難解釋的 AI 方法。
 - [ ] 考慮使用資料集、程式碼和訓練流程透明度更高的開放原始碼模型。
 
-:::
+---
 
 #### 公平性、偏見與歧視 {#fairness-bias-and-discrimination}
 
@@ -854,7 +868,9 @@ CCS 針對每項協議提供專屬的買方指引，詳細說明每個步驟，�
 
 同樣重要的是考量[無障礙](https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction)，確保所有人都能獲得同等效益，並考量與輔助科技的互動。您可以在《[英國政府數位服務設計手冊](https://www.gov.uk/service-manual)》中找到更多關於[無障礙設計與測試](https://www.gov.uk/service-manual/helping-people-to-use-your-service/testing-for-accessibility)的資訊。
 
-:::note[實務建議]
+---
+
+**實務建議**
 
 - [ ] 在整個 AI 專案生命週期中實作偏見緩解措施與公平性評估。
 - [ ] 遵循人權法、《[2010 年平等法](https://www.legislation.gov.uk/ukpga/2010/15/contents)》、[公部門平等義務](https://www.gov.uk/government/publications/public-sector-equality-duty)（Public Sector Equality Duty），以及[英國平等與人權委員會](https://www.gov.uk/government/organisations/equality-and-human-rights-commission)（Equality and Human Rights Commission）發布的《公共服務 AI 使用指引》。
@@ -863,7 +879,7 @@ CCS 針對每項協議提供專屬的買方指引，詳細說明每個步驟，�
 - [ ] 留意在某些情況下，使用 AI 可能導致更難履行《2010 年平等法》所規定的法律義務，例如難以將抽象的演算法分群與受保護群體之間建立關聯。
 - [ ] 採取持續評估的方法，跟上不斷變化的公平性考量與社會期待。
 
-:::
+---
 
 #### 可課責性與責任 {#accountability-and-responsibility}
 
@@ -903,7 +919,9 @@ CCS 針對每項協議提供專屬的買方指引，詳細說明每個步驟，�
 
 最終，由 AI 系統產生或輔助做成的任何產出或決策，其責任始終由該公部門組織承擔。當 AI 是向廠商採購取得時，請確保供應商了解其職責與法律責任，實施必要的風險緩解措施並分享所有相關資訊。
 
-:::note[實務建議]
+---
+
+**實務建議**
 
 - [ ] 在開發、部署或使用 AI 時，遵循現有的法律規定、指引與政策，以及供應商的使用條款。
 - [ ] 清楚定義 AI 生命週期中所有參與者的職責、可課責性與法律責任。當向廠商採購 AI 時，於契約中明定詳細的職責與法律責任。
@@ -913,7 +931,7 @@ CCS 針對每項協議提供專屬的買方指引，詳細說明每個步驟，�
 - [ ] 對 AI 的使用採取以風險為基礎的做法，並考量[在高風險應用中使用 AI 是否真的合適](#identifying-use-cases-for-ai)。
 - [ ] 使用保證技術評估 AI 系統的效能。《[AI 保證入門指南](https://www.gov.uk/government/publications/introduction-to-ai-assurance/introduction-to-ai-assurance#:~:text=2.1%20Introduction,the%20wider%20AI%20governance%20landscape.)》是很好的起點，《[AI 保證技術組合](https://www.gov.uk/guidance/cdei-portfolio-of-ai-assurance-techniques)》則提供實際案例。
 
-:::
+---
 
 #### 異議與救濟機制 {#contestability-and-redress}
 
@@ -931,7 +949,9 @@ CCS 針對每項協議提供專屬的買方指引，詳細說明每個步驟，�
 
 雖然異議與救濟機制提供了減輕損害的途徑，但由於並非所有受影響者都能察覺所受到的損害，因此單靠這些機制並不足以確保負責任地使用這些技術。遵循「[安全且負責任地使用 AI](#using-ai-safely-and-responsibly)」（Using AI safely and responsibly）章節中所探討的原則，將有助於您在損害發生前識別風險。
 
-:::note[實務建議]
+---
+
+**實務建議**
 
 - [ ] 建立讓使用者或受影響的個人能夠通報與 AI 系統相關的潛在風險或危害事件的機制。
 - [ ] 指定一名或多名專案高階負責人（SRO）負責監控通報情況，並在 AI 系統的生命週期中實施適當的改進措施。
@@ -940,7 +960,7 @@ CCS 針對每項協議提供專屬的買方指引，詳細說明每個步驟，�
 - [ ] 針對每個使用 AI 的專案，確保您的資源配置充足，以回應透過公開溝通管道收到的訊息，並在系統的整個生命週期中視需要進行調整。
 - [ ] 制定應變計畫，以便在識別出無法接受的風險，而需暫時或永久停止使用 AI 系統時，維持必要服務的持續運作。
 
-:::
+---
 
 #### 社會福祉與公共利益 {#societal-wellbeing-and-public-good}
 
@@ -964,7 +984,9 @@ AI 可能被視為一種缺乏人情味、疏離、甚至令人感到格格不�
 
 除了上述幾點，您亦可參考英國國家統計局（Office for National Statistics）的[倫理指南](https://uksa.statisticsauthority.gov.uk/publication/considering-public-good-in-research-and-statistics-ethics-guidance/)，以進一步了解並闡述您的專案所能帶來的潛在公共福祉。
 
-:::note[實務建議]
+---
+
+**實務建議**
 
 - [ ] 在定義與部署 AI 系統時，與更廣泛的社會互動，包括公民社會團體、代表性不足的個人、最可能受到傷害者、非政府組織、學術界等。理解他們的價值觀、需求與優先事項，將有助於確保您的 AI 產品為社會帶來實質效益。
 - [ ] 權衡使用 AI 系統可能帶來的正面影響與潛在的負面影響。
@@ -973,7 +995,7 @@ AI 可能被視為一種缺乏人情味、疏離、甚至令人感到格格不�
 - [ ] 在開始開發前，評估訓練及／或部署您的 AI 系統所造成的環境影響。考量該影響是否為效益與能源消耗之間的合理權衡，以及是否有較不耗能的系統能達到相同或類似的成果。同時也請考量您可以採取哪些措施，[使技術的使用更具永續性](https://www.gov.uk/guidance/make-your-technology-sustainable)。
 - [ ] 評估潛在模型供應商與其他合作夥伴組織的環保表現（包括其再生能源使用情形、節能基礎設施與永續實務），並選擇低碳排放的電網。
 
-:::
+---
 
 ### 法律考量 {#legal-considerations}
 
@@ -1056,14 +1078,16 @@ AI 潛在的智慧財產權問題已被廣泛討論。您的法律人員或律�
 
 例如，現行法律框架可能不允許您將打算自動化的程序交由機器執行，或者法規可能規定必須由特定人員作成決定。
 
-:::note[實務建議]
+---
+
+**實務建議**
 
 - [ ] 請確保在 AI 專案啟動之初，即納入法律專業人員。他們能協助您處理法律上的複雜問題，並識別與資料保護、契約協議、智慧財產權、平等議題及公法原則合規相關的潛在法律風險。
 - [ ] 鑑於不當處理個人資料可能帶來的嚴重後果，請與法律專家合作，確保您遵循資料保護法規，並了解如何降低與資料隱私及資安相關的風險。
 - [ ] 請與法律專家共同擬定健全的契約與協議，用於採購或授權 AI 工具，並將智慧財產權、透明度層級、法律責任分配，以及處理系統錯誤或故障的程序等議題納入考量。
 - [ ] 尋求法律建議，以確定您的 AI 專案是否符合現有的法律框架，或是否需要制定新法。了解法律限制有助於降低遭受法律挑戰的風險，並確保您遵守法律要求。
 
-:::
+---
 
 ### 資料保護與隱私 {#data-protection-and-privacy}
 
@@ -1104,13 +1128,15 @@ AI 驅動的技術具有顯著優勢，但如果實施流程中未能特別關�
 
 這將確保您實施適當的技術與組織措施，以保護[資料主體](https://ico.org.uk/for-organisations/data-protection-fee/legal-definitions-fees/#:~:text=compliance%20with%20them.-,Data%20subject,to%20whom%20personal%20data%20relates)（data subject）之權利，並遵循《英國一般資料保護規則》與《2018 年資料保護法》所規範的[資料保護原則](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/)。
 
-:::note[實務建議]
+---
+
+**實務建議**
 
 - [ ] 在高階主管層級建立 AI 風險的權責歸屬。
 - [ ] 將 AI 的監督機制整合至您的治理流程中。
 - [ ] 採取以風險為基礎的做法，明確定義風險胃納，並遵循[資料保護設計原則與資料保護預設原則](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/guide-to-accountability-and-governance/accountability-and-governance/data-protection-by-design-and-default/)（data protection by design and by default）。
 
-:::
+---
 
 #### 合法性與目的限制 {#lawfulness-and-purpose-limitation}
 
@@ -1152,7 +1178,9 @@ AI 系統經常將個人資料重新用於與原始蒐集目的不同的新用�
 
 若您的評估顯示個人的資料保護權利面臨高風險，且即使已採取緩解措施，仍無法充分降低這些風險，您必須在開始處理個人資料之前諮詢英國資訊專員辦公室（ICO）。
 
-:::note[實務建議]
+---
+
+**實務建議**
 
 - [ ] 在組建團隊時，應尋求資料合規專業人員的支援，包括資料保護、法律及隱私領域專家。
 - [ ] 識別資料處理作業及其目的，並盤點個人資料來源與流向。
@@ -1162,7 +1190,7 @@ AI 系統經常將個人資料重新用於與原始蒐集目的不同的新用�
 - [ ] 識別任何在英國境外進行的處理作業，以便在資料保護制度可能未達適足標準的司法管轄區中採取額外的防護措施來保護個人資料。
 - [ ] 評估 AI 系統用途的任何變更，並確保您的 AI 系統持續合規且合法。
 
-:::
+---
 
 #### 透明度與個人權利 {#transparency-and-individual-rights}
 
@@ -1178,14 +1206,16 @@ AI 系統經常將個人資料重新用於與原始蒐集目的不同的新用�
 
 透明度原則適用於從所有來源蒐集的個人資料，包括具備蒐集新資料能力之 AI 系統的互動特性，這些資料可能包含文字與影音輸入。例如，若您使用臉部辨識技術進行公共區域監控，就需要明確告知資料主體以保持透明。您可以透過清楚的標示，以及提供相關資料控制者、所蒐集的資訊、處理目的與合法依據，以及資料保存期限等資訊來做到這一點。
 
-:::note[實務建議]
+---
+
+**實務建議**
 
 - [ ] 以淺顯易懂的語言說明您的系統。
 - [ ] 對於處理個人資料的目的、保留期限，以及參與處理活動的第三方，應保持透明。
 - [ ] 對於自動化決策的存在及其性質應保持透明，依規定使用《[演算法透明度記錄標準](https://www.gov.uk/government/collections/algorithmic-transparency-recording-standard-hub)》（ATRS），或將其作為最佳實務自願採用。
 - [ ] 針對這些系統所產生的結果提供清楚的說明並遵循相關指引，例如 ICO 的《[以 AI 做成決策的說明](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/explaining-decisions-made-with-artificial-intelligence/)》（Explaining decisions made with AI）。
 
-:::
+---
 
 #### 公平性 {#fairness}
 
@@ -1203,7 +1233,9 @@ AI 系統經常將個人資料重新用於與原始蒐集目的不同的新用�
 
 生物辨識資料若是為了識別個人身分而進行處理，亦被視為特殊類別的個人資料。您必須確保用於擷取與處理此類資料的技術以公開方式運作，並具備準確度、比例性與公平性，並部署狹窄的「辨識區域」。例如，若某人經過攝影機前，其圖像未達到潛在比對的門檻值，則應立即刪除其資料。
 
-:::note[實務建議]
+---
+
+**實務建議**
 
 - [ ] 透過[資料保護影響評估](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/)識別對個人權利與自由的風險，並評估您的處理是否為達成目的所必要、符合比例且公平。
 - [ ] 使用 ICO 的《[AI 資料保護與風險工具包](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/ai-and-data-protection-risk-toolkit/)》，降低對個人權利與自由的風險。
@@ -1211,7 +1243,7 @@ AI 系統經常將個人資料重新用於與原始蒐集目的不同的新用�
 - [ ] 向使用者明確表明您正在維護其隱私權，使其安心，包括在清楚的[隱私聲明](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/the-right-to-be-informed/what-methods-can-we-use-to-provide-privacy-information/)中提供簡易的權利行使程序。
 - [ ] 處理使用者提出的任何異議（例如與完全自動化決策相關、或涉及重大法律影響的情況），透過實施防護措施（例如有意義的人類介入，或建立有效的程序以取得並考量個人意見及更正事實錯誤）加以因應。
 
-:::
+---
 
 #### 資料最小化 {#data-minimisation}
 
@@ -1221,13 +1253,15 @@ AI 系統經常將個人資料重新用於與原始蒐集目的不同的新用�
 
 舉例而言，您可以考慮使用隱私加強技術（Privacy-Enhancing Technologies, PET），在有效利用資料的同時，提供更強的保護並維護資料隱私。部分 PET 提供新的匿名化工具，部分則能針對私有資料集進行協作分析，使資料得以在不揭露資料副本的情況下被使用。PET 具備多種用途：您可以運用它們來強化資料治理決策，或作為促進資料協作、並透過稽核提升可課責性的工具。以資料為核心的解決方案範例之一，是建立「合成資料」。這是一種人工資料集，不包含任何關於「真實」個人的實際資料，但在特徵與比例關係上完整反映原始資料集的所有統計面向。
 
-:::note[實務建議]
+---
+
+**實務建議**
 
 - [ ] 為您對個人資料的使用提出正當理由，運用您的資料保護影響評估（DPIA）思考您正在解決的問題，使您最終只使用執行任務所需的最少個人資料。較少的個人資料意味著較低的風險。
 - [ ] 透過使用適當的去識別化技術（如遮蔽、假名化與加密），降低個人因處理其個人資料而被識別的風險。
 - [ ] 參考英國資訊專員辦公室（ICO）關於[隱私加強技術（PET）](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/privacy-enhancing-technologies/)的指引。
 
-:::
+---
 
 #### 儲存限制 {#storage-limitation}
 
@@ -1239,12 +1273,14 @@ AI 系統經常將個人資料重新用於與原始蒐集目的不同的新用�
 
 您應梳理個人資料在開發、測試與部署各階段的完整流向，並運用資料最小化、匿名化技術以及最終的刪除機制，以不可逆之方式轉換或移除個人資料。
 
-:::note[實務建議]
+---
+
+**實務建議**
 
 - [ ] 視需要使用資料最小化與[匿名化技術](https://ico.org.uk/media/about-the-ico/documents/4018606/chapter-2-anonymisation-draft.pdf)，盡可能移除或不可逆地轉換個人資料。
 - [ ] 在隱私聲明中明確揭露個人資料的保留期限。
 
-:::
+---
 
 #### 人類監督 {#human-oversight}
 
@@ -1252,12 +1288,14 @@ AI 系統經常將個人資料重新用於與原始蒐集目的不同的新用�
 
 AI 系統需要在生命週期的所有階段導入審議流程，使人類與機器的能力結合，以在執行任務時達成最佳成果。然而，人類的輸入必須是「有意義的」。AI 系統中應該有多少人類參與，取決於若干因素，例如輸出的複雜程度、其潛在影響，以及所需的人類專業知識多寡（例如法律及醫療領域）。
 
-:::note[實務建議]
+---
+
+**實務建議**
 
 - [ ] 設計、記錄並評估各階段中納入有意義的人工審查流程之時機，以及在做出最終決策時，將額外考量哪些資訊。
 - [ ] 請參閱英國資訊專員辦公室（ICO）[針對《英國一般資料保護規則》下自動化決策所發布的指引](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/automated-decision-making-and-profiling/what-does-the-uk-gdpr-say-about-automated-decision-making-and-profiling/)，以進一步釐清哪些類型的決策會產生法律後果或類似重大影響。
 
-:::
+---
 
 #### 準確度 {#accuracy}
 
@@ -1267,14 +1305,16 @@ AI 系統需要在生命週期的所有階段導入審議流程，使人類與�
 
 您需要明確表明，AI 系統的輸出結果是基於統計的推測而非事實，包括說明資料的來源以及推論是如何產生的。
 
-:::note[實務建議]
+---
+
+**實務建議**
 
 - [ ] 在訓練與測試期間，對照現有知識與專業經驗測試 AI 輸出結果。
 - [ ] 明確告知輸出結果屬於基於統計的推測，而非事實。
 - [ ] 記錄資料來源及用於產生結論的 AI 系統。
 - [ ] 實作相關流程，以考量個人的回饋意見、觀點及對事實錯誤的更正。
 
-:::
+---
 
 ### 資安 {#security}
 
@@ -1714,7 +1754,7 @@ AI 工具應該與所有其他第三方軟體一視同仁。即使僅用於實�
 
 ---
 
-:::note[實務建議]
+**實務建議**
 
 <strong>適用於 AI</strong>
 
@@ -1728,9 +1768,9 @@ AI 工具應該與所有其他第三方軟體一視同仁。即使僅用於實�
 - [ ] 切勿將任何公務資訊直接輸入公開的 AI 應用程式或 API，除非該資訊已公開發布或已獲准發布。在特定應用程式中，若透過商業授權提供不同的資料處理條款，可能適用例外情形，例如 Microsoft Copilot。
 - [ ] 在試用 AI 工具時，請留意資安，切勿假設預設組態已具備資安防護。
 
-:::
+---
 
-:::note[實務建議]
+**實務建議**
 
 <strong>適用於生成式 AI</strong>
 
@@ -1742,7 +1782,7 @@ AI 工具應該與所有其他第三方軟體一視同仁。即使僅用於實�
 - [ ] 避免在面向公眾的政府網站上部署 LLM 聊天機器人，除非在該特定使用情境下，直接 prompt 注入的風險屬於可接受範圍。
 - [ ] 主持虛擬會議時，主辦人應該驗證所有與會者的身分，並於會議開始時明確聲明不允許使用第三方 AI 會議逐字稿工具。
 
-:::
+---
 
 ### 治理 {#governance}
 
@@ -1839,7 +1879,9 @@ AI 品質保證確保 AI 服務符合服務水準要求，並提供該服務適�
 
 隨著系統與環境持續演進，當前的程序可能與 AI 系統訓練時期的狀態產生顯著偏離。這種現象稱為模型漂移（model drift），可能需要對 AI 系統中的模型進行重新訓練或導入新模型。密切監控至關重要，以便您能盡早發現此情況，減少對 AI 系統可能造成的干擾。
 
-:::note[實務建議]
+---
+
+**實務建議**
 
 - [ ] 與您組織的保證團隊聯繫，並參閱《[AI 保證技術組合](https://www.gov.uk/guidance/cdei-portfolio-of-ai-assurance-techniques)》。
 - [ ] 設立 AI 治理委員會，或將 AI 專家納入既有的治理委員會。
@@ -1850,7 +1892,7 @@ AI 品質保證確保 AI 服務符合服務水準要求，並提供該服務適�
 - [ ] 運用品質保證技術，確保您的 AI 產品可信賴、可課責、透明、穩健、具資安防護且具韌性，並能尊重隱私、緩解偏見、確保公平性。
 - [ ] 充分運用現有的訓練資源，包括公務員學習平台上關於「[AI 商業價值](https://learn.civilservice.gov.uk/courses/oPEgywmEQumlVAmXlgnRqw)」與「[理解 AI 倫理](https://learn.civilservice.gov.uk/courses/f7Sf3JPkTQiwYgr2qatDEw)」的課程。
 
-:::
+---
 
 ## 附錄：公部門 AI 應用案例 {#appendix-example-ai-use-cases-in-the-pub}
 

@@ -261,3 +261,8 @@
 .footer a:hover {
   color: #009999 !important; /* 滑鼠懸停時色系一致化(藍綠色) */
 }
+
+/* 圖說、表題置中（在 Markdown 以 <p className="caption"> 標示） */
+.markdown .caption {
+  text-align: center;
+}
