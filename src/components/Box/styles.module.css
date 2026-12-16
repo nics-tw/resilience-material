@@ -1,4 +1,0 @@
-/* 不傳圖示時，Docusaurus 仍會留下空的圖示欄位（含右邊距），在此移除以免標題前留白 */
-.box [class*='admonitionIcon'] {
-  display: none;
-}
