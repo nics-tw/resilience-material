@@ -1,0 +1,47 @@
+/* 取自原文 PDF 的灰藍色（CMYK C58 M33 Y2 K12，螢幕約 #6382A7），
+   同色相略調暗為 #59779E，使白字、白底對比皆 ≥ 4.5:1（4.61:1）；
+   標籤、標題、直線同色，與原文一致 */
+.recommendation {
+  --rec-accent: #59779e;
+  --rec-label-bg: #59779e;
+  --rec-line: #59779e;
+  margin: 1.75rem 0;
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem);
+}
+
+/* 深色模式：標題改用同色相的淺色（對深色底 8.2:1）；標籤維持 #59779E 以保留白字對比 */
+[data-theme='dark'] .recommendation {
+  --rec-accent: #a4b5cc;
+  --rec-label-bg: #59779e;
+  --rec-line: #59779e;
+}
+
+.title {
+  margin: 0 0 0.5rem;
+  color: var(--rec-accent);
+  font-size: 1.2rem;
+  line-height: 1.5;
+}
+
+/* 透明外框：Windows 高對比模式會移除背景色，外框可保留標籤輪廓 */
+.label {
+  display: inline-block;
+  margin-right: 0.25em;
+  padding: 0.1em 0.55em;
+  border: 1px solid transparent;
+  border-radius: 0.4rem;
+  background: var(--rec-label-bg);
+  color: #ffffff;
+  font-size: 0.85em;
+  line-height: 1.4;
+  vertical-align: 0.1em;
+}
+
+.content {
+  padding-left: 1rem;
+  border-left: 2px solid var(--rec-line);
+}
+
+.content > :last-child {
+  margin-bottom: 0;
+}
