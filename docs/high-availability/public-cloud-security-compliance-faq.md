@@ -327,7 +327,7 @@ import { FAQGroup, FAQItem } from '@site/src/components/FAQ';
     ---
     **適用解決方案：** ■ hicloud 解決方案；■ 開源解決方案
 
-    **關鍵設定：** 詳見[資料存放地理位置限制技術報告](https://drive.google.com/file/d/1kvvap5SroOcGMr1G9tJFQ4UfIPgjBW0S/view?usp=drive_link)，p.3, p.8
+    **關鍵設定：** 詳見《資料存放地理位置限制技術報告》：[研究背景與目的](/material/high-availability/cloud-geo-restriction-guide/#1-研究背景與目的)、[地理位置限制依據](/material/high-availability/cloud-geo-restriction-guide/#21-雲端服務資料存放地理位置限制依據)。
   </FAQItem>
   <FAQItem question="4.A1.Q2：這次建置主要會使用 AWS, Azure, GCP 這三大公有雲。請問在這三個平臺中，哪些區域是我們絕對要避開的「限制地區」？">
     A：
@@ -338,7 +338,7 @@ import { FAQGroup, FAQItem } from '@site/src/components/FAQ';
     ---
     **適用解決方案：** ■ hicloud 解決方案；■ 開源解決方案
 
-    **關鍵設定：** 詳見[資料存放地理位置限制技術報告](https://drive.google.com/file/d/1kvvap5SroOcGMr1G9tJFQ4UfIPgjBW0S/view?usp=drive_link)，p.13, p.28, p.51 及 附件附表
+    **關鍵設定：** 詳見《資料存放地理位置限制技術報告》：[AWS 服務設定指引](/material/high-availability/cloud-geo-restriction-guide/#服務設定指引)、[Azure 服務設定指引](/material/high-availability/cloud-geo-restriction-guide/#服務設定指引-1)、[GCP 服務設定指引](/material/high-availability/cloud-geo-restriction-guide/#服務設定指引-2)、[公有雲服務區域資訊表](/material/high-availability/cloud-geo-restriction-guide/#附件公有雲服務區域資訊表)。
   </FAQItem>
   <FAQItem question="4.A1.Q3：無論是物件儲存（S3, Blob Storage, GCS）或虛擬機器（EC2, VM, GCE），我們在建立服務時最基本要注意哪一點？">
     A：事前確認區域是共通性原則。在建立資源時，務必在選擇部署區域（Region）時，主動排除限制地區的區域代碼，確保靜態資料儲存的實際地理位置符合要求。
@@ -346,7 +346,7 @@ import { FAQGroup, FAQItem } from '@site/src/components/FAQ';
     ---
     **適用解決方案：** ■ hicloud 解決方案；■ 開源解決方案
 
-    **關鍵設定：** 詳見[資料存放地理位置限制技術報告](https://drive.google.com/file/d/1kvvap5SroOcGMr1G9tJFQ4UfIPgjBW0S/view?usp=drive_link)，p.9, p.81
+    **關鍵設定：** 詳見《資料存放地理位置限制技術報告》：[地理位置限制依據](/material/high-availability/cloud-geo-restriction-guide/#21-雲端服務資料存放地理位置限制依據)、[共通性原則](/material/high-availability/cloud-geo-restriction-guide/#共通性原則)。
   </FAQItem>
   <FAQItem question="4.A1.Q4：針對 Azure 的 Blob Storage 或 Virtual Machines ，有一個特殊的備援風險組合，是什麼？">
     A：異地備援風險是 Azure 的一大重點。當您選擇 Southeast Asia (新加坡) 區域時，若啟用異地備援功能（GRS/GZRS），資料會自動複製到其配對的 East Asia (香港) 區域，將違反資安合規性要求，建議應避免選用此類組合。
@@ -354,7 +354,7 @@ import { FAQGroup, FAQItem } from '@site/src/components/FAQ';
     ---
     **適用解決方案：** ■ hicloud 解決方案；■ 開源解決方案
 
-    **關鍵設定：** 詳見[資料存放地理位置限制技術報告](https://drive.google.com/file/d/1kvvap5SroOcGMr1G9tJFQ4UfIPgjBW0S/view?usp=drive_link)，p.3, p.28, p.79
+    **關鍵設定：** 詳見《資料存放地理位置限制技術報告》：[Azure 服務設定指引](/material/high-availability/cloud-geo-restriction-guide/#服務設定指引-1)、[研究結果彙整](/material/high-availability/cloud-geo-restriction-guide/#四個平台三種服務研究結果彙整)。
   </FAQItem>
   <FAQItem question="4.A1.Q5：我們機關使用 GCP 的服務較多，如何從管理最高層級就強制限制所有人不能將資源部署到香港區域，避免人為疏失？">
     A：針對 GCP，建議優先採用「組織政策 (Organization Policy)」功能。您可以透過設定組織層級的自訂限制，從源頭強制限制所有專案和使用者部署資源的區域，藉此系統性地排除 asia-east2 (香港)。
@@ -362,7 +362,7 @@ import { FAQGroup, FAQItem } from '@site/src/components/FAQ';
     ---
     **適用解決方案：** ■ hicloud 解決方案；■ 開源解決方案
 
-    **關鍵設定：** 詳見[資料存放地理位置限制技術報告](https://drive.google.com/file/d/1kvvap5SroOcGMr1G9tJFQ4UfIPgjBW0S/view?usp=drive_link)，p.3, p.51, p.79
+    **關鍵設定：** 詳見《資料存放地理位置限制技術報告》：[GCP 服務設定指引](/material/high-availability/cloud-geo-restriction-guide/#服務設定指引-2)、[GCP 組織政策](/material/high-availability/cloud-geo-restriction-guide/#組織政策-organization-policy)、[研究結果彙整](/material/high-availability/cloud-geo-restriction-guide/#四個平台三種服務研究結果彙整)。
   </FAQItem>
 </FAQGroup>
 
@@ -374,7 +374,7 @@ import { FAQGroup, FAQItem } from '@site/src/components/FAQ';
     ---
     **適用解決方案：** ■ hicloud 解決方案；■ 開源解決方案
 
-    **關鍵設定：** 詳見[資料存放地理位置限制技術報告](https://drive.google.com/file/d/1kvvap5SroOcGMr1G9tJFQ4UfIPgjBW0S/view?usp=drive_link)，p.9, p.11
+    **關鍵設定：** 詳見《資料存放地理位置限制技術報告》：[地理位置限制依據](/material/high-availability/cloud-geo-restriction-guide/#21-雲端服務資料存放地理位置限制依據)、[影響範圍與服務選定標準](/material/high-availability/cloud-geo-restriction-guide/#23-影響範圍與服務選定標準)。
   </FAQItem>
   <FAQItem question="4.A2.Q2：在 CDN 服務中， AWS CloudFront 如何設定才能完全符合規範，確保節點不會建在大陸、香港、澳門？">
     A：AWS CloudFront 具有完整的地理位置控制能力。請務必透過「價格級距 (Price Class)」功能，設定為「僅使用北美和歐洲」或更嚴格的選項，來限制邊緣節點的地理分布。同時，建議建立從 root account 在組織層級套用「地理限制」規則，明確封鎖來自限制地區的存取請求。
@@ -382,7 +382,7 @@ import { FAQGroup, FAQItem } from '@site/src/components/FAQ';
     ---
     **適用解決方案：** ■ hicloud 解決方案；■ 開源解決方案
 
-    **關鍵設定：** 詳見[資料存放地理位置限制技術報告](https://drive.google.com/file/d/1kvvap5SroOcGMr1G9tJFQ4UfIPgjBW0S/view?usp=drive_link)，p.3, p.13, p.79
+    **關鍵設定：** 詳見《資料存放地理位置限制技術報告》：[AWS 服務設定指引](/material/high-availability/cloud-geo-restriction-guide/#服務設定指引)、[AWS CloudFront](/material/high-availability/cloud-geo-restriction-guide/#cloudfront)、[研究結果彙整](/material/high-availability/cloud-geo-restriction-guide/#四個平台三種服務研究結果彙整)。
   </FAQItem>
   <FAQItem question="4.A2.Q3：Azure Front Door 和 Google Cloud CDN 在地理位置管控上有什麼限制，建議我們使用嗎？">
     A：由於這兩項服務目前無法保證快取資料不部署於限制地區 （無法排除邊緣節點），雖然可以拒絕特定地區的存取請求 (WAF/Cloud Armor)，但仍存在快取資料落地的風險。若有嚴格資安要求，建議應避免使用，或優先考量 AWS CloudFront 或 Cloudflare Enterprise 方案。
@@ -390,7 +390,7 @@ import { FAQGroup, FAQItem } from '@site/src/components/FAQ';
     ---
     **適用解決方案：** ■ hicloud 解決方案；■ 開源解決方案
 
-    **關鍵設定：** 詳見[資料存放地理位置限制技術報告](https://drive.google.com/file/d/1kvvap5SroOcGMr1G9tJFQ4UfIPgjBW0S/view?usp=drive_link)，p.3, p.28, p.51, pp.79-80
+    **關鍵設定：** 詳見《資料存放地理位置限制技術報告》：[Azure 服務設定指引](/material/high-availability/cloud-geo-restriction-guide/#服務設定指引-1)、[Azure Front Door](/material/high-availability/cloud-geo-restriction-guide/#front-door)、[GCP 服務設定指引](/material/high-availability/cloud-geo-restriction-guide/#服務設定指引-2)、[Google Cloud CDN](/material/high-availability/cloud-geo-restriction-guide/#cloud-cdn)、[研究結果彙整](/material/high-availability/cloud-geo-restriction-guide/#四個平台三種服務研究結果彙整)、[主要注意事項](/material/high-availability/cloud-geo-restriction-guide/#主要注意事項)。
   </FAQItem>
   <FAQItem question="4.A2.Q4：如果我們選擇 Cloudflare CDN ，需要達到哪種方案等級才能完全排除中港澳節點？">
     A：Cloudflare 必須升級至 Enterprise 方案，才能確保完整的地理位置控制能力，使用地理節點排除功能。標準方案只能限制存取請求，無法阻止快取節點的建立。
@@ -398,7 +398,7 @@ import { FAQGroup, FAQItem } from '@site/src/components/FAQ';
     ---
     **適用解決方案：** ■ hicloud 解決方案；■ 開源解決方案
 
-    **關鍵設定：** 詳見[資料存放地理位置限制技術報告](https://drive.google.com/file/d/1kvvap5SroOcGMr1G9tJFQ4UfIPgjBW0S/view?usp=drive_link)，p.3, p.76, pp.79-80
+    **關鍵設定：** 詳見《資料存放地理位置限制技術報告》：[Cloudflare 服務設定指引](/material/high-availability/cloud-geo-restriction-guide/#服務設定指引-3)、[Cloudflare CDN 設定](/material/high-availability/cloud-geo-restriction-guide/#cloudflare-cdn-設定)、[研究結果彙整](/material/high-availability/cloud-geo-restriction-guide/#四個平台三種服務研究結果彙整)、[主要注意事項](/material/high-availability/cloud-geo-restriction-guide/#主要注意事項)。
   </FAQItem>
   <FAQItem question="4.A2.Q5：除了地理位置限制，還建議我們在資料安全上額外做什麼強化措施？">
     A：建議採取「客戶受管金鑰 (CMK)」機制進行靜態資料加密。透過各平臺的金鑰管理服務（如 AWS KMS, Azure Key Vault, GCP Cloud KMS），機關可以對敏感資料的存取權限與生命週期保有完整的掌控權，大幅提升整體安全性。
@@ -406,7 +406,7 @@ import { FAQGroup, FAQItem } from '@site/src/components/FAQ';
     ---
     **適用解決方案：** ■ hicloud 解決方案；■ 開源解決方案
 
-    **關鍵設定：** 詳見[資料存放地理位置限制技術報告](https://drive.google.com/file/d/1kvvap5SroOcGMr1G9tJFQ4UfIPgjBW0S/view?usp=drive_link)，p.9, p.13, p.28, p.51
+    **關鍵設定：** 詳見《資料存放地理位置限制技術報告》：[地理位置限制依據](/material/high-availability/cloud-geo-restriction-guide/#21-雲端服務資料存放地理位置限制依據)、[AWS 服務設定指引](/material/high-availability/cloud-geo-restriction-guide/#服務設定指引)、[Azure 服務設定指引](/material/high-availability/cloud-geo-restriction-guide/#服務設定指引-1)、[GCP 服務設定指引](/material/high-availability/cloud-geo-restriction-guide/#服務設定指引-2)。
   </FAQItem>
   <FAQItem question="4.A2.Q6：如果我們未來採用本文件範圍以外的雲端服務，應該依循什麼共通性原則？">
     A：共通性原則有三： 
@@ -417,7 +417,7 @@ import { FAQGroup, FAQItem } from '@site/src/components/FAQ';
     ---
     **適用解決方案：** ■ hicloud 解決方案；■ 開源解決方案
 
-    **關鍵設定：** 詳見[資料存放地理位置限制技術報告](https://drive.google.com/file/d/1kvvap5SroOcGMr1G9tJFQ4UfIPgjBW0S/view?usp=drive_link)，p.81
+    **關鍵設定：** 詳見《資料存放地理位置限制技術報告》：[共通性原則](/material/high-availability/cloud-geo-restriction-guide/#共通性原則)。
   </FAQItem>
 </FAQGroup>
 
