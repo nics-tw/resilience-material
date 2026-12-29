@@ -253,12 +253,12 @@ function DocSidebarItemCategoryCollapsible({
   const isTopLevelCategory = !isSidebarSubgroup && collapsible && href;
 
   const handleItemClick = (e: React.MouseEvent) => {
-    onItemClick?.(item);
     if (isTopLevelCategory) {
       e.preventDefault();
       updateCollapsed();
       return;
     }
+    onItemClick?.(item);
     if (collapsible) {
       if (href) {
         if (isCurrentPage) {
