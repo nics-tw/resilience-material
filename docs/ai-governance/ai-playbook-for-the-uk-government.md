@@ -71,13 +71,13 @@ AI 是一個廣泛的領域，其研究與創新發展迅速，各界對其潛�
 
 <Anchor id="translator-note-1-ref" />
 
-目前的 AI 系統缺乏推理能力與情境感知 <sup>[[譯注 1]](#translator-note-1)</sup>，其限制會因您所使用的工具及其運作環境而異。AI 系統的準確度也無法獲得保證。您應該了解[如何安全且負責任地使用 AI 工具](#principle-2)，運用各種技術來提升其輸出的準確度與正確性，並建立相應的測試程序。
+目前的 AI 系統缺乏推理能力與情境感知 <sup>[[譯註 1]](#translator-note-1)</sup>，其限制會因您所使用的工具及其運作環境而異。AI 系統的準確度也無法獲得保證。您應該了解[如何安全且負責任地使用 AI 工具](#principle-2)，運用各種技術來提升其輸出的準確度與正確性，並建立相應的測試程序。
 
 您可以在「[認識 AI](#understanding-ai)」章節中進一步了解 AI 的定義及其能力。
 
 <Anchor id="translator-note-1" />
 
-<p style={{fontSize: '0.9em', color: 'var(--ifm-color-emphasis-700)'}}>譯注 1：本指引發布於 2025 年 2 月。此後，具推理能力的大型語言模型已有顯著進展，但其推理結果仍不穩定，也難以掌握使用者未提供的背景脈絡，因此使用時仍需人工判斷與查核。 <a href="#translator-note-1-ref" aria-label="回到正文">↩</a></p>
+<p style={{fontSize: '0.9em', color: 'var(--ifm-color-emphasis-700)'}}>譯註 1：本指引發布於 2025 年 2 月。此後，具推理能力的大型語言模型已有顯著進展，但其推理結果仍不穩定，也難以掌握使用者未提供的背景脈絡，因此使用時仍需人工判斷與查核。 <a href="#translator-note-1-ref" aria-label="回到正文">↩</a></p>
 
 ### <strong>原則 2：</strong><span style={{fontWeight: 'normal'}}>合法、合乎倫理且負責任地使用 AI</span> {#principle-2}
 
@@ -415,7 +415,7 @@ CDDO 於 2023 年及 2024 年針對 AI 所進行的跨政府使用者研究，�
 
 <Anchor id="translator-note-2-ref" />
 
-我們已推出一系列免費線上學習資源供所有公務員使用。<sup><a href="#translator-note-2">[譯注 2]</a></sup>這些資源涵蓋多項主題：
+我們已推出一系列免費線上學習資源供所有公務員使用。<sup><a href="#translator-note-2">[譯註 2]</a></sup>這些資源涵蓋多項主題：
 
 - [AI 與生成式 AI 的基礎知識](https://learn.civilservice.gov.uk/courses/3TI2CaGVQ8y8Gx06k-0Qsg)，包括其能力與限制
 - [理解 AI 倫理](https://learn.civilservice.gov.uk/courses/f7Sf3JPkTQiwYgr2qatDEw)
@@ -430,7 +430,7 @@ AI 課程可於[公務員學習平台](https://learn.civilservice.gov.uk/courses
 
 <Anchor id="translator-note-2" />
 
-<p style={{fontSize: '0.9em', color: 'var(--ifm-color-emphasis-700)'}}>譯注 2：原文所列學習資源係以英國公務員為對象。臺灣讀者可參閱數位發展部發布之<a href="https://moda.gov.tw/digital-affairs/digital-service/ai-resource/18248">《公部門人工智慧應用參考手冊》</a>，以及行政院人事行政總處<a href="https://elearn.hrd.gov.tw/mooc/index.php">「e等公務園+學習平臺」</a>等資源。 <a href="#translator-note-2-ref" aria-label="回到正文">↩</a></p>
+<p style={{fontSize: '0.9em', color: 'var(--ifm-color-emphasis-700)'}}>譯註 2：原文所列學習資源係以英國公務員為對象。臺灣讀者可參閱數位發展部發布之<a href="https://moda.gov.tw/digital-affairs/digital-service/ai-resource/18248">《公部門人工智慧應用參考手冊》</a>，以及行政院人事行政總處<a href="https://elearn.hrd.gov.tw/mooc/index.php">「e等公務園+學習平臺」</a>等資源。 <a href="#translator-note-2-ref" aria-label="回到正文">↩</a></p>
 
 ---
 
