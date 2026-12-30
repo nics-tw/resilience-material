@@ -55,7 +55,11 @@ export default function DocSidebarNavbarItemWrapper(props: Props): ReactNode {
     }
     e.preventDefault();
     flushSync(() => mobileSidebar.toggle());
-    mobileSidebar.toggle();
+    flushSync(() => mobileSidebar.toggle());
+    const close = document.querySelector('.navbar-sidebar--show .navbar-sidebar__close');
+    if (close instanceof HTMLElement) {
+      close.focus();
+    }
   };
 
   return <DocSidebarNavbarItem {...props} onClick={handleClick} />;
