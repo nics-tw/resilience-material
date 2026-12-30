@@ -161,6 +161,8 @@ const sidebars: SidebarsConfig = {
         'ai-governance/ai-playbook-for-the-uk-government',
         'ai-governance/security-recommendations-for-a-generative-ai-system',
         'ai-governance/towards-a-common-reporting-framework-for-ai-incidents',
+        'ai-governance/nist-sp-800-218a-secure-software-development-practices-for-generative-ai',
+        'ai-governance/nist-sp-800-63b-4-authentication-and-authenticator-management',
       ],
     },
     {

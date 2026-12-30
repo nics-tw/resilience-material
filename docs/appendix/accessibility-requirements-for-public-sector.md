@@ -38,7 +38,7 @@
 例如，有人可能會要求提供[替代的、無障礙格式的資訊](https://www.gov.uk/government/publications/inclusive-communication/accessible-communication-formats)，如大字體印刷或錄音。有許多因素可以決定[是否為「合理」](https://www.citizensadvice.org.uk/law-and-courts/discrimination/what-are-the-different-types-of-discrimination/duty-to-make-reasonable-adjustments-for-disabled-people/)的調整。
 
 內部網路網站（Intranet）和外部網路網站（Extranet）均適用無障礙法規。這些是在公部門工作（或和公部門一起工作）的身心障礙員工可以使用的內部（Internal）網站。  
-譯注：[內部網路網站（Intranet）和外部網路網站（Extranet）的介紹](https://www.ithome.com.tw/news/9464)
+譯註：[內部網路網站（Intranet）和外部網路網站（Extranet）的介紹](https://www.ithome.com.tw/news/9464)
 
 無障礙性法規涵蓋為公眾使用而開發的公部門行動應用程式。這些法規涵蓋領域包含了公部門機構等使用客製化應用程式功能性或品牌的選擇。
 

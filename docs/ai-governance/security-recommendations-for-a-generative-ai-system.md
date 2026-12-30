@@ -17,7 +17,7 @@ description: "法國 ANSSI 生成式 AI 系統安全建議（ANSSI-PA-102）中�
 
 :::warning[警告]
 
-本文件由法國國家網路安全局（Agence nationale de la sécurité des systèmes d'information, ANSSI）編撰，標題為<strong>《生成式 AI 系統安全建議》</strong>，可於 [cyber.gouv.fr/en](https://cyber.gouv.fr/en/publications) 自由取閱。
+本文件由法國國家資訊系統安全局（Agence nationale de la sécurité des systèmes d'information, ANSSI）編撰，標題為<strong>《生成式 AI 系統安全建議》</strong>，可於 [cyber.gouv.fr/en](https://cyber.gouv.fr/en/publications) 自由取閱。
 
 本文件為 ANSSI 之原創著作，採用 Etalab 專案小組發布之 Open Licence v2.0 授權條款。
 
@@ -418,7 +418,7 @@ AI 系統生命週期各階段所對應的三個技術環境應彼此隔離。�
 
 <Recommendation id="r14" title="在公有雲端服務部署 AI 系統時，優先選擇 SecNumCloud 託管服務">
 
-若組織選擇使用公有雲端服務託管，建議在以下情況下採用可信賴的 SecNumCloud 服務方案<sup>譯註1</sup>：
+若組織選擇使用公有雲端服務託管，建議在以下情況下採用可信賴的 SecNumCloud 服務方案<sup>[譯註 1]</sup>：
 
 - AI 系統處理的資料被視為機敏資料；
 - AI 系統對業務的影響被視為關鍵；
@@ -428,7 +428,7 @@ AI 系統生命週期各階段所對應的三個技術環境應彼此隔離。�
 
 在設計專案時，必須一律實作不含任何 AI 的降級模式，以便在 AI 系統無法使用或發生故障時，仍能滿足業務需求。
 
-譯註 1. SecNumCloud 為法國 ANSSI 針對雲端服務供應商所訂定的資安資格認定制度。
+譯註 1：SecNumCloud 為法國 ANSSI 針對雲端服務供應商所訂定的資安資格認定制度。
 
 <Recommendation id="r15" title="提供不依賴 AI 系統的業務服務降級版本">
 

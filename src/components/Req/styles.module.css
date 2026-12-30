@@ -1,0 +1,21 @@
+:root {
+  --req-bg: #f0f0f0;
+  --req-fg: #000;
+}
+
+:global(html[data-theme='dark']) {
+  --req-bg: rgba(255, 255, 255, 0.14);
+  --req-fg: #fff;
+}
+
+/* 規範用語：仿原文之黑色粗體加灰色底色（深色模式為白字）；
+   各等級外觀相同 */
+.term {
+  padding: 0.1em 0.35em;
+  margin: 0 0.1em;
+  font-weight: 700;
+  color: var(--req-fg);
+  background: var(--req-bg);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
