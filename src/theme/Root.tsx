@@ -20,6 +20,12 @@ function useFocusOnRouteChange(): void {
 
     // Small delay to let the new page content render
     const timer = setTimeout(() => {
+      const mobileSidebarClose = document.querySelector('.navbar-sidebar--show .navbar-sidebar__close');
+      if (mobileSidebarClose instanceof HTMLElement) {
+        mobileSidebarClose.focus({preventScroll: true});
+        return;
+      }
+
       // Prefer the article heading, fall back to main, then the skip-target
       const target =
         document.querySelector('main h1') ??

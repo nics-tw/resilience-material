@@ -26,7 +26,7 @@
 }
 
 /* For readability concerns, you should choose a lighter palette in dark mode. */
-[data-theme='dark'] {
+html[data-theme='dark'] {
   --ifm-color-primary: #25c2a0;
   --ifm-color-primary-dark: #21af90;
   --ifm-color-primary-darker: #1fa588;
@@ -278,4 +278,28 @@
 /* 圖說、表題置中（在 Markdown 以 <p className="caption"> 標示） */
 .markdown .caption {
   text-align: center;
+}
+
+/* 文章內文連結 */
+.theme-doc-markdown a {
+  color: var(--ifm-color-primary-darkest);
+  text-decoration: underline;
+}
+
+.theme-doc-markdown a:hover {
+  color: var(--ifm-color-primary-darkest);
+  text-decoration-thickness: 2px;
+}
+
+.theme-doc-markdown a.hash-link {
+  text-decoration: none;
+}
+
+html[data-theme='dark'] .theme-doc-markdown a {
+  color: var(--ifm-color-primary);
+}
+
+/* 固定淺色底的表格（如 SP 800-218A）內，深色模式仍用淺色模式的連結色 */
+html[data-theme='dark'] .theme-doc-markdown td[style*='background-color']:not([style*='var(']):not([style*='rgba(']) a {
+  color: #006b6b;
 }
